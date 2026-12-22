@@ -1,0 +1,19 @@
+rule,metric,false alarm (no bias),score/direct,score/proxy,label/direct,label/proxy
+null-calibrated,Average odds diff,5%,0.2 (-2.0 pp),2 (-3.0 pp),0.05 (-0.1 pp),not detected
+threshold,Average odds diff,0%,0.3 (-3.2 pp),5 (-8.4 pp),not detected,not detected
+null-calibrated,Calibration gap,5%,0.1 (-0.9 pp),2 (-3.0 pp),0.05 (-0.1 pp),0.5 (-0.7 pp)
+threshold,Calibration gap,0%,0.5 (-5.6 pp),not detected,0.1 (-0.2 pp),not detected
+null-calibrated,Disparate impact (4/5),5%,0.2 (-2.0 pp),2 (-3.0 pp),not detected,not detected
+threshold,Disparate impact (4/5),0%,0.75 (-8.6 pp),not detected,not detected,not detected
+null-calibrated,Dem. parity diff,5%,0.2 (-2.0 pp),2 (-3.0 pp),not detected,not detected
+threshold,Dem. parity diff,24%,— (false alarms),— (false alarms),— (false alarms),— (false alarms)
+null-calibrated,Fairlearn DP ratio min/max,5%,2 (-42.7 pp),not detected,not detected,not detected
+threshold,Fairlearn DP ratio min/max,67%,— (false alarms),— (false alarms),— (false alarms),— (false alarms)
+null-calibrated,Fairlearn EO diff min/max,5%,3 (-70.7 pp),not detected,not detected,not detected
+threshold,Fairlearn EO diff min/max,100%,— (false alarms),— (false alarms),— (false alarms),— (false alarms)
+null-calibrated,Equalized odds diff (max),5%,0.3 (-3.2 pp),5 (-8.4 pp),0.05 (-0.1 pp),not detected
+threshold,Equalized odds diff (max),95%,— (false alarms),— (false alarms),— (false alarms),— (false alarms)
+null-calibrated,Equal opportunity diff,5%,0.2 (-2.0 pp),2 (-3.0 pp),not detected,not detected
+threshold,Equal opportunity diff,0%,1 (-12.6 pp),not detected,not detected,not detected
+null-calibrated,Predictive parity diff,5%,0.5 (-5.6 pp),5 (-8.4 pp),0.02 (-0.0 pp),0.5 (-0.7 pp)
+threshold,Predictive parity diff,0%,not detected,not detected,0.15 (-0.3 pp),not detected

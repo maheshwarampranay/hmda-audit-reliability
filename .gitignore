@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+injection/results/draws_*.csv.gz
+baseline/xgb_100k_baseline_fairness/
+*.log

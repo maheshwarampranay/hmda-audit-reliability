@@ -1,0 +1,18 @@
+AUC of tract minority share for Black vs White: 0.778
+Mean tract minority share: White 29.9%, Black 56.9%
+
+Real approval rate by tract-minority-share quintile:
+          mean          size       
+race     Black  White  Black  White
+q                                  
+Q1 low   0.452  0.775   1158  48986
+Q2       0.664  0.815   1887  45700
+Q3       0.668  0.810   3511  40949
+Q4       0.652  0.787   6153  34438
+Q5 high  0.629  0.744  11874  25214
+
+Race-blind model, predicted vs actual approval on the same test split (mean over 3 seeds):
+                  appr_W  appr_B     DIR  actual_W  actual_B
+features                                                    
++ tract share     0.8682  0.7565  0.8715    0.7892    0.6329
+10 repo features  0.8665  0.7715  0.8904    0.7892    0.6329

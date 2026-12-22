@@ -1,0 +1,12 @@
+fairlearn==0.14.0
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.6
+pyarrow==26.0.1
+scikit-learn==1.9.1
+scipy==1.18.1
+tabulate==0.10.0
+xgboost==3.4.1
+joblib
+jupyter
+statsmodels  # supporting/permutation_null.py only

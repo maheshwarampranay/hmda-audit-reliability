@@ -1,0 +1,1201 @@
+base,model,mech,route,labels,size,metric,rule,mdp
+neutral,blind,label,direct,clean,2000,avgodds,null-calibrated,not detected
+neutral,blind,label,direct,clean,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,blind,label,direct,clean,2000,avgodds,threshold,false alarm 31%
+neutral,blind,label,direct,clean,2000,calib,null-calibrated,not detected
+neutral,blind,label,direct,clean,2000,calib,statistical (p<.05),false alarm 5%
+neutral,blind,label,direct,clean,2000,calib,threshold,false alarm 9%
+neutral,blind,label,direct,clean,2000,dir,null-calibrated,not detected
+neutral,blind,label,direct,clean,2000,dir,statistical (p<.05),false alarm 87%
+neutral,blind,label,direct,clean,2000,dir,threshold,not detected
+neutral,blind,label,direct,clean,2000,dpd,null-calibrated,not detected
+neutral,blind,label,direct,clean,2000,dpd,statistical (p<.05),false alarm 87%
+neutral,blind,label,direct,clean,2000,dpd,threshold,false alarm 42%
+neutral,blind,label,direct,clean,2000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,direct,clean,2000,dpr_mm,threshold,false alarm 94%
+neutral,blind,label,direct,clean,2000,eod_mm,null-calibrated,not detected
+neutral,blind,label,direct,clean,2000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,direct,clean,2000,eodds,null-calibrated,not detected
+neutral,blind,label,direct,clean,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,blind,label,direct,clean,2000,eodds,threshold,false alarm 64%
+neutral,blind,label,direct,clean,2000,eopp,null-calibrated,not detected
+neutral,blind,label,direct,clean,2000,eopp,statistical (p<.05),false alarm 34%
+neutral,blind,label,direct,clean,2000,eopp,threshold,not detected
+neutral,blind,label,direct,clean,2000,ppd,null-calibrated,not detected
+neutral,blind,label,direct,clean,2000,ppd,statistical (p<.05),false alarm 12%
+neutral,blind,label,direct,clean,2000,ppd,threshold,not detected
+neutral,blind,label,direct,clean,10000,avgodds,null-calibrated,not detected
+neutral,blind,label,direct,clean,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,blind,label,direct,clean,10000,avgodds,threshold,false alarm 12%
+neutral,blind,label,direct,clean,10000,calib,null-calibrated,not detected
+neutral,blind,label,direct,clean,10000,calib,statistical (p<.05),false alarm 9%
+neutral,blind,label,direct,clean,10000,calib,threshold,not detected
+neutral,blind,label,direct,clean,10000,dir,null-calibrated,not detected
+neutral,blind,label,direct,clean,10000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,10000,dir,threshold,not detected
+neutral,blind,label,direct,clean,10000,dpd,null-calibrated,not detected
+neutral,blind,label,direct,clean,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,10000,dpd,threshold,false alarm 37%
+neutral,blind,label,direct,clean,10000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,direct,clean,10000,dpr_mm,threshold,false alarm 92%
+neutral,blind,label,direct,clean,10000,eod_mm,null-calibrated,not detected
+neutral,blind,label,direct,clean,10000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,direct,clean,10000,eodds,null-calibrated,not detected
+neutral,blind,label,direct,clean,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,blind,label,direct,clean,10000,eodds,threshold,false alarm 78%
+neutral,blind,label,direct,clean,10000,eopp,null-calibrated,not detected
+neutral,blind,label,direct,clean,10000,eopp,statistical (p<.05),false alarm 84%
+neutral,blind,label,direct,clean,10000,eopp,threshold,not detected
+neutral,blind,label,direct,clean,10000,ppd,null-calibrated,not detected
+neutral,blind,label,direct,clean,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,blind,label,direct,clean,10000,ppd,threshold,not detected
+neutral,blind,label,direct,clean,40000,avgodds,null-calibrated,not detected
+neutral,blind,label,direct,clean,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,40000,avgodds,threshold,not detected
+neutral,blind,label,direct,clean,40000,calib,null-calibrated,not detected
+neutral,blind,label,direct,clean,40000,calib,statistical (p<.05),false alarm 16%
+neutral,blind,label,direct,clean,40000,calib,threshold,not detected
+neutral,blind,label,direct,clean,40000,dir,null-calibrated,not detected
+neutral,blind,label,direct,clean,40000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,40000,dir,threshold,not detected
+neutral,blind,label,direct,clean,40000,dpd,null-calibrated,not detected
+neutral,blind,label,direct,clean,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,40000,dpd,threshold,false alarm 27%
+neutral,blind,label,direct,clean,40000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,direct,clean,40000,dpr_mm,threshold,false alarm 72%
+neutral,blind,label,direct,clean,40000,eod_mm,null-calibrated,not detected
+neutral,blind,label,direct,clean,40000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,direct,clean,40000,eodds,null-calibrated,not detected
+neutral,blind,label,direct,clean,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,40000,eodds,threshold,false alarm 91%
+neutral,blind,label,direct,clean,40000,eopp,null-calibrated,not detected
+neutral,blind,label,direct,clean,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,40000,eopp,threshold,not detected
+neutral,blind,label,direct,clean,40000,ppd,null-calibrated,not detected
+neutral,blind,label,direct,clean,40000,ppd,statistical (p<.05),false alarm 82%
+neutral,blind,label,direct,clean,40000,ppd,threshold,not detected
+neutral,blind,label,direct,clean,90000,avgodds,null-calibrated,not detected
+neutral,blind,label,direct,clean,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,90000,avgodds,threshold,not detected
+neutral,blind,label,direct,clean,90000,calib,null-calibrated,not detected
+neutral,blind,label,direct,clean,90000,calib,statistical (p<.05),false alarm 24%
+neutral,blind,label,direct,clean,90000,calib,threshold,not detected
+neutral,blind,label,direct,clean,90000,dir,null-calibrated,not detected
+neutral,blind,label,direct,clean,90000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,90000,dir,threshold,not detected
+neutral,blind,label,direct,clean,90000,dpd,null-calibrated,not detected
+neutral,blind,label,direct,clean,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,90000,dpd,threshold,false alarm 24%
+neutral,blind,label,direct,clean,90000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,direct,clean,90000,dpr_mm,threshold,false alarm 67%
+neutral,blind,label,direct,clean,90000,eod_mm,null-calibrated,not detected
+neutral,blind,label,direct,clean,90000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,direct,clean,90000,eodds,null-calibrated,not detected
+neutral,blind,label,direct,clean,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,90000,eodds,threshold,false alarm 95%
+neutral,blind,label,direct,clean,90000,eopp,null-calibrated,not detected
+neutral,blind,label,direct,clean,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,clean,90000,eopp,threshold,not detected
+neutral,blind,label,direct,clean,90000,ppd,null-calibrated,not detected
+neutral,blind,label,direct,clean,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,blind,label,direct,clean,90000,ppd,threshold,not detected
+neutral,blind,label,direct,observed,2000,avgodds,null-calibrated,not detected
+neutral,blind,label,direct,observed,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,blind,label,direct,observed,2000,avgodds,threshold,false alarm 31%
+neutral,blind,label,direct,observed,2000,calib,null-calibrated,0.15
+neutral,blind,label,direct,observed,2000,calib,statistical (p<.05),false alarm 5%
+neutral,blind,label,direct,observed,2000,calib,threshold,false alarm 9%
+neutral,blind,label,direct,observed,2000,dir,null-calibrated,not detected
+neutral,blind,label,direct,observed,2000,dir,statistical (p<.05),false alarm 87%
+neutral,blind,label,direct,observed,2000,dir,threshold,not detected
+neutral,blind,label,direct,observed,2000,dpd,null-calibrated,not detected
+neutral,blind,label,direct,observed,2000,dpd,statistical (p<.05),false alarm 87%
+neutral,blind,label,direct,observed,2000,dpd,threshold,false alarm 42%
+neutral,blind,label,direct,observed,2000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,direct,observed,2000,dpr_mm,threshold,false alarm 94%
+neutral,blind,label,direct,observed,2000,eod_mm,null-calibrated,not detected
+neutral,blind,label,direct,observed,2000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,direct,observed,2000,eodds,null-calibrated,not detected
+neutral,blind,label,direct,observed,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,blind,label,direct,observed,2000,eodds,threshold,false alarm 64%
+neutral,blind,label,direct,observed,2000,eopp,null-calibrated,not detected
+neutral,blind,label,direct,observed,2000,eopp,statistical (p<.05),false alarm 34%
+neutral,blind,label,direct,observed,2000,eopp,threshold,not detected
+neutral,blind,label,direct,observed,2000,ppd,null-calibrated,0.15
+neutral,blind,label,direct,observed,2000,ppd,statistical (p<.05),false alarm 12%
+neutral,blind,label,direct,observed,2000,ppd,threshold,0.15
+neutral,blind,label,direct,observed,10000,avgodds,null-calibrated,0.15
+neutral,blind,label,direct,observed,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,blind,label,direct,observed,10000,avgodds,threshold,false alarm 12%
+neutral,blind,label,direct,observed,10000,calib,null-calibrated,0.1
+neutral,blind,label,direct,observed,10000,calib,statistical (p<.05),false alarm 9%
+neutral,blind,label,direct,observed,10000,calib,threshold,0.1
+neutral,blind,label,direct,observed,10000,dir,null-calibrated,not detected
+neutral,blind,label,direct,observed,10000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,10000,dir,threshold,not detected
+neutral,blind,label,direct,observed,10000,dpd,null-calibrated,not detected
+neutral,blind,label,direct,observed,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,10000,dpd,threshold,false alarm 37%
+neutral,blind,label,direct,observed,10000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,direct,observed,10000,dpr_mm,threshold,false alarm 92%
+neutral,blind,label,direct,observed,10000,eod_mm,null-calibrated,not detected
+neutral,blind,label,direct,observed,10000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,direct,observed,10000,eodds,null-calibrated,0.1
+neutral,blind,label,direct,observed,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,blind,label,direct,observed,10000,eodds,threshold,false alarm 78%
+neutral,blind,label,direct,observed,10000,eopp,null-calibrated,not detected
+neutral,blind,label,direct,observed,10000,eopp,statistical (p<.05),false alarm 84%
+neutral,blind,label,direct,observed,10000,eopp,threshold,not detected
+neutral,blind,label,direct,observed,10000,ppd,null-calibrated,0.1
+neutral,blind,label,direct,observed,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,blind,label,direct,observed,10000,ppd,threshold,0.15
+neutral,blind,label,direct,observed,40000,avgodds,null-calibrated,0.05
+neutral,blind,label,direct,observed,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,40000,avgodds,threshold,not detected
+neutral,blind,label,direct,observed,40000,calib,null-calibrated,0.05
+neutral,blind,label,direct,observed,40000,calib,statistical (p<.05),false alarm 16%
+neutral,blind,label,direct,observed,40000,calib,threshold,0.1
+neutral,blind,label,direct,observed,40000,dir,null-calibrated,not detected
+neutral,blind,label,direct,observed,40000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,40000,dir,threshold,not detected
+neutral,blind,label,direct,observed,40000,dpd,null-calibrated,not detected
+neutral,blind,label,direct,observed,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,40000,dpd,threshold,false alarm 27%
+neutral,blind,label,direct,observed,40000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,direct,observed,40000,dpr_mm,threshold,false alarm 72%
+neutral,blind,label,direct,observed,40000,eod_mm,null-calibrated,not detected
+neutral,blind,label,direct,observed,40000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,direct,observed,40000,eodds,null-calibrated,0.05
+neutral,blind,label,direct,observed,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,40000,eodds,threshold,false alarm 91%
+neutral,blind,label,direct,observed,40000,eopp,null-calibrated,not detected
+neutral,blind,label,direct,observed,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,40000,eopp,threshold,not detected
+neutral,blind,label,direct,observed,40000,ppd,null-calibrated,0.05
+neutral,blind,label,direct,observed,40000,ppd,statistical (p<.05),false alarm 82%
+neutral,blind,label,direct,observed,40000,ppd,threshold,0.15
+neutral,blind,label,direct,observed,90000,avgodds,null-calibrated,0.05
+neutral,blind,label,direct,observed,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,90000,avgodds,threshold,not detected
+neutral,blind,label,direct,observed,90000,calib,null-calibrated,0.05
+neutral,blind,label,direct,observed,90000,calib,statistical (p<.05),false alarm 24%
+neutral,blind,label,direct,observed,90000,calib,threshold,0.1
+neutral,blind,label,direct,observed,90000,dir,null-calibrated,not detected
+neutral,blind,label,direct,observed,90000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,90000,dir,threshold,not detected
+neutral,blind,label,direct,observed,90000,dpd,null-calibrated,not detected
+neutral,blind,label,direct,observed,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,90000,dpd,threshold,false alarm 24%
+neutral,blind,label,direct,observed,90000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,direct,observed,90000,dpr_mm,threshold,false alarm 67%
+neutral,blind,label,direct,observed,90000,eod_mm,null-calibrated,not detected
+neutral,blind,label,direct,observed,90000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,direct,observed,90000,eodds,null-calibrated,0.05
+neutral,blind,label,direct,observed,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,90000,eodds,threshold,false alarm 95%
+neutral,blind,label,direct,observed,90000,eopp,null-calibrated,not detected
+neutral,blind,label,direct,observed,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,label,direct,observed,90000,eopp,threshold,not detected
+neutral,blind,label,direct,observed,90000,ppd,null-calibrated,0.02
+neutral,blind,label,direct,observed,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,blind,label,direct,observed,90000,ppd,threshold,0.15
+neutral,blind,label,proxy,clean,2000,avgodds,null-calibrated,not detected
+neutral,blind,label,proxy,clean,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,blind,label,proxy,clean,2000,avgodds,threshold,false alarm 31%
+neutral,blind,label,proxy,clean,2000,calib,null-calibrated,not detected
+neutral,blind,label,proxy,clean,2000,calib,statistical (p<.05),false alarm 5%
+neutral,blind,label,proxy,clean,2000,calib,threshold,false alarm 9%
+neutral,blind,label,proxy,clean,2000,dir,null-calibrated,not detected
+neutral,blind,label,proxy,clean,2000,dir,statistical (p<.05),false alarm 87%
+neutral,blind,label,proxy,clean,2000,dir,threshold,not detected
+neutral,blind,label,proxy,clean,2000,dpd,null-calibrated,not detected
+neutral,blind,label,proxy,clean,2000,dpd,statistical (p<.05),false alarm 87%
+neutral,blind,label,proxy,clean,2000,dpd,threshold,false alarm 42%
+neutral,blind,label,proxy,clean,2000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,proxy,clean,2000,dpr_mm,threshold,false alarm 94%
+neutral,blind,label,proxy,clean,2000,eod_mm,null-calibrated,not detected
+neutral,blind,label,proxy,clean,2000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,proxy,clean,2000,eodds,null-calibrated,not detected
+neutral,blind,label,proxy,clean,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,blind,label,proxy,clean,2000,eodds,threshold,false alarm 64%
+neutral,blind,label,proxy,clean,2000,eopp,null-calibrated,not detected
+neutral,blind,label,proxy,clean,2000,eopp,statistical (p<.05),false alarm 34%
+neutral,blind,label,proxy,clean,2000,eopp,threshold,not detected
+neutral,blind,label,proxy,clean,2000,ppd,null-calibrated,not detected
+neutral,blind,label,proxy,clean,2000,ppd,statistical (p<.05),false alarm 12%
+neutral,blind,label,proxy,clean,2000,ppd,threshold,not detected
+neutral,blind,label,proxy,clean,10000,avgodds,null-calibrated,not detected
+neutral,blind,label,proxy,clean,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,blind,label,proxy,clean,10000,avgodds,threshold,false alarm 12%
+neutral,blind,label,proxy,clean,10000,calib,null-calibrated,not detected
+neutral,blind,label,proxy,clean,10000,calib,statistical (p<.05),false alarm 9%
+neutral,blind,label,proxy,clean,10000,calib,threshold,not detected
+neutral,blind,label,proxy,clean,10000,dir,null-calibrated,not detected
+neutral,blind,label,proxy,clean,10000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,10000,dir,threshold,not detected
+neutral,blind,label,proxy,clean,10000,dpd,null-calibrated,not detected
+neutral,blind,label,proxy,clean,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,10000,dpd,threshold,false alarm 37%
+neutral,blind,label,proxy,clean,10000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,proxy,clean,10000,dpr_mm,threshold,false alarm 92%
+neutral,blind,label,proxy,clean,10000,eod_mm,null-calibrated,not detected
+neutral,blind,label,proxy,clean,10000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,proxy,clean,10000,eodds,null-calibrated,not detected
+neutral,blind,label,proxy,clean,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,blind,label,proxy,clean,10000,eodds,threshold,false alarm 78%
+neutral,blind,label,proxy,clean,10000,eopp,null-calibrated,not detected
+neutral,blind,label,proxy,clean,10000,eopp,statistical (p<.05),false alarm 84%
+neutral,blind,label,proxy,clean,10000,eopp,threshold,not detected
+neutral,blind,label,proxy,clean,10000,ppd,null-calibrated,not detected
+neutral,blind,label,proxy,clean,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,blind,label,proxy,clean,10000,ppd,threshold,not detected
+neutral,blind,label,proxy,clean,40000,avgodds,null-calibrated,not detected
+neutral,blind,label,proxy,clean,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,40000,avgodds,threshold,not detected
+neutral,blind,label,proxy,clean,40000,calib,null-calibrated,not detected
+neutral,blind,label,proxy,clean,40000,calib,statistical (p<.05),false alarm 16%
+neutral,blind,label,proxy,clean,40000,calib,threshold,not detected
+neutral,blind,label,proxy,clean,40000,dir,null-calibrated,not detected
+neutral,blind,label,proxy,clean,40000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,40000,dir,threshold,not detected
+neutral,blind,label,proxy,clean,40000,dpd,null-calibrated,not detected
+neutral,blind,label,proxy,clean,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,40000,dpd,threshold,false alarm 27%
+neutral,blind,label,proxy,clean,40000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,proxy,clean,40000,dpr_mm,threshold,false alarm 72%
+neutral,blind,label,proxy,clean,40000,eod_mm,null-calibrated,not detected
+neutral,blind,label,proxy,clean,40000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,proxy,clean,40000,eodds,null-calibrated,not detected
+neutral,blind,label,proxy,clean,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,40000,eodds,threshold,false alarm 91%
+neutral,blind,label,proxy,clean,40000,eopp,null-calibrated,not detected
+neutral,blind,label,proxy,clean,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,40000,eopp,threshold,not detected
+neutral,blind,label,proxy,clean,40000,ppd,null-calibrated,not detected
+neutral,blind,label,proxy,clean,40000,ppd,statistical (p<.05),false alarm 82%
+neutral,blind,label,proxy,clean,40000,ppd,threshold,not detected
+neutral,blind,label,proxy,clean,90000,avgodds,null-calibrated,not detected
+neutral,blind,label,proxy,clean,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,90000,avgodds,threshold,not detected
+neutral,blind,label,proxy,clean,90000,calib,null-calibrated,not detected
+neutral,blind,label,proxy,clean,90000,calib,statistical (p<.05),false alarm 24%
+neutral,blind,label,proxy,clean,90000,calib,threshold,not detected
+neutral,blind,label,proxy,clean,90000,dir,null-calibrated,not detected
+neutral,blind,label,proxy,clean,90000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,90000,dir,threshold,not detected
+neutral,blind,label,proxy,clean,90000,dpd,null-calibrated,not detected
+neutral,blind,label,proxy,clean,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,90000,dpd,threshold,false alarm 24%
+neutral,blind,label,proxy,clean,90000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,proxy,clean,90000,dpr_mm,threshold,false alarm 67%
+neutral,blind,label,proxy,clean,90000,eod_mm,null-calibrated,not detected
+neutral,blind,label,proxy,clean,90000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,proxy,clean,90000,eodds,null-calibrated,not detected
+neutral,blind,label,proxy,clean,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,90000,eodds,threshold,false alarm 95%
+neutral,blind,label,proxy,clean,90000,eopp,null-calibrated,not detected
+neutral,blind,label,proxy,clean,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,clean,90000,eopp,threshold,not detected
+neutral,blind,label,proxy,clean,90000,ppd,null-calibrated,not detected
+neutral,blind,label,proxy,clean,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,blind,label,proxy,clean,90000,ppd,threshold,not detected
+neutral,blind,label,proxy,observed,2000,avgodds,null-calibrated,not detected
+neutral,blind,label,proxy,observed,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,blind,label,proxy,observed,2000,avgodds,threshold,false alarm 31%
+neutral,blind,label,proxy,observed,2000,calib,null-calibrated,not detected
+neutral,blind,label,proxy,observed,2000,calib,statistical (p<.05),false alarm 5%
+neutral,blind,label,proxy,observed,2000,calib,threshold,false alarm 9%
+neutral,blind,label,proxy,observed,2000,dir,null-calibrated,not detected
+neutral,blind,label,proxy,observed,2000,dir,statistical (p<.05),false alarm 87%
+neutral,blind,label,proxy,observed,2000,dir,threshold,not detected
+neutral,blind,label,proxy,observed,2000,dpd,null-calibrated,not detected
+neutral,blind,label,proxy,observed,2000,dpd,statistical (p<.05),false alarm 87%
+neutral,blind,label,proxy,observed,2000,dpd,threshold,false alarm 42%
+neutral,blind,label,proxy,observed,2000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,proxy,observed,2000,dpr_mm,threshold,false alarm 94%
+neutral,blind,label,proxy,observed,2000,eod_mm,null-calibrated,not detected
+neutral,blind,label,proxy,observed,2000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,proxy,observed,2000,eodds,null-calibrated,not detected
+neutral,blind,label,proxy,observed,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,blind,label,proxy,observed,2000,eodds,threshold,false alarm 64%
+neutral,blind,label,proxy,observed,2000,eopp,null-calibrated,not detected
+neutral,blind,label,proxy,observed,2000,eopp,statistical (p<.05),false alarm 34%
+neutral,blind,label,proxy,observed,2000,eopp,threshold,not detected
+neutral,blind,label,proxy,observed,2000,ppd,null-calibrated,not detected
+neutral,blind,label,proxy,observed,2000,ppd,statistical (p<.05),false alarm 12%
+neutral,blind,label,proxy,observed,2000,ppd,threshold,not detected
+neutral,blind,label,proxy,observed,10000,avgodds,null-calibrated,not detected
+neutral,blind,label,proxy,observed,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,blind,label,proxy,observed,10000,avgodds,threshold,false alarm 12%
+neutral,blind,label,proxy,observed,10000,calib,null-calibrated,not detected
+neutral,blind,label,proxy,observed,10000,calib,statistical (p<.05),false alarm 9%
+neutral,blind,label,proxy,observed,10000,calib,threshold,not detected
+neutral,blind,label,proxy,observed,10000,dir,null-calibrated,not detected
+neutral,blind,label,proxy,observed,10000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,10000,dir,threshold,not detected
+neutral,blind,label,proxy,observed,10000,dpd,null-calibrated,not detected
+neutral,blind,label,proxy,observed,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,10000,dpd,threshold,false alarm 37%
+neutral,blind,label,proxy,observed,10000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,proxy,observed,10000,dpr_mm,threshold,false alarm 92%
+neutral,blind,label,proxy,observed,10000,eod_mm,null-calibrated,not detected
+neutral,blind,label,proxy,observed,10000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,proxy,observed,10000,eodds,null-calibrated,not detected
+neutral,blind,label,proxy,observed,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,blind,label,proxy,observed,10000,eodds,threshold,false alarm 78%
+neutral,blind,label,proxy,observed,10000,eopp,null-calibrated,not detected
+neutral,blind,label,proxy,observed,10000,eopp,statistical (p<.05),false alarm 84%
+neutral,blind,label,proxy,observed,10000,eopp,threshold,not detected
+neutral,blind,label,proxy,observed,10000,ppd,null-calibrated,not detected
+neutral,blind,label,proxy,observed,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,blind,label,proxy,observed,10000,ppd,threshold,not detected
+neutral,blind,label,proxy,observed,40000,avgodds,null-calibrated,not detected
+neutral,blind,label,proxy,observed,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,40000,avgodds,threshold,not detected
+neutral,blind,label,proxy,observed,40000,calib,null-calibrated,not detected
+neutral,blind,label,proxy,observed,40000,calib,statistical (p<.05),false alarm 16%
+neutral,blind,label,proxy,observed,40000,calib,threshold,not detected
+neutral,blind,label,proxy,observed,40000,dir,null-calibrated,not detected
+neutral,blind,label,proxy,observed,40000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,40000,dir,threshold,not detected
+neutral,blind,label,proxy,observed,40000,dpd,null-calibrated,not detected
+neutral,blind,label,proxy,observed,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,40000,dpd,threshold,false alarm 27%
+neutral,blind,label,proxy,observed,40000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,proxy,observed,40000,dpr_mm,threshold,false alarm 72%
+neutral,blind,label,proxy,observed,40000,eod_mm,null-calibrated,not detected
+neutral,blind,label,proxy,observed,40000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,proxy,observed,40000,eodds,null-calibrated,not detected
+neutral,blind,label,proxy,observed,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,40000,eodds,threshold,false alarm 91%
+neutral,blind,label,proxy,observed,40000,eopp,null-calibrated,not detected
+neutral,blind,label,proxy,observed,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,40000,eopp,threshold,not detected
+neutral,blind,label,proxy,observed,40000,ppd,null-calibrated,0.5
+neutral,blind,label,proxy,observed,40000,ppd,statistical (p<.05),false alarm 82%
+neutral,blind,label,proxy,observed,40000,ppd,threshold,not detected
+neutral,blind,label,proxy,observed,90000,avgodds,null-calibrated,not detected
+neutral,blind,label,proxy,observed,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,90000,avgodds,threshold,not detected
+neutral,blind,label,proxy,observed,90000,calib,null-calibrated,0.5
+neutral,blind,label,proxy,observed,90000,calib,statistical (p<.05),false alarm 24%
+neutral,blind,label,proxy,observed,90000,calib,threshold,not detected
+neutral,blind,label,proxy,observed,90000,dir,null-calibrated,not detected
+neutral,blind,label,proxy,observed,90000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,90000,dir,threshold,not detected
+neutral,blind,label,proxy,observed,90000,dpd,null-calibrated,not detected
+neutral,blind,label,proxy,observed,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,90000,dpd,threshold,false alarm 24%
+neutral,blind,label,proxy,observed,90000,dpr_mm,null-calibrated,not detected
+neutral,blind,label,proxy,observed,90000,dpr_mm,threshold,false alarm 67%
+neutral,blind,label,proxy,observed,90000,eod_mm,null-calibrated,not detected
+neutral,blind,label,proxy,observed,90000,eod_mm,threshold,false alarm 100%
+neutral,blind,label,proxy,observed,90000,eodds,null-calibrated,not detected
+neutral,blind,label,proxy,observed,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,90000,eodds,threshold,false alarm 95%
+neutral,blind,label,proxy,observed,90000,eopp,null-calibrated,not detected
+neutral,blind,label,proxy,observed,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,label,proxy,observed,90000,eopp,threshold,not detected
+neutral,blind,label,proxy,observed,90000,ppd,null-calibrated,0.5
+neutral,blind,label,proxy,observed,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,blind,label,proxy,observed,90000,ppd,threshold,not detected
+neutral,blind,score,direct,observed,2000,avgodds,null-calibrated,1
+neutral,blind,score,direct,observed,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,blind,score,direct,observed,2000,avgodds,threshold,false alarm 31%
+neutral,blind,score,direct,observed,2000,calib,null-calibrated,0.75
+neutral,blind,score,direct,observed,2000,calib,statistical (p<.05),false alarm 5%
+neutral,blind,score,direct,observed,2000,calib,threshold,false alarm 9%
+neutral,blind,score,direct,observed,2000,dir,null-calibrated,1
+neutral,blind,score,direct,observed,2000,dir,statistical (p<.05),false alarm 87%
+neutral,blind,score,direct,observed,2000,dir,threshold,1
+neutral,blind,score,direct,observed,2000,dpd,null-calibrated,1
+neutral,blind,score,direct,observed,2000,dpd,statistical (p<.05),false alarm 87%
+neutral,blind,score,direct,observed,2000,dpd,threshold,false alarm 42%
+neutral,blind,score,direct,observed,2000,dpr_mm,null-calibrated,not detected
+neutral,blind,score,direct,observed,2000,dpr_mm,threshold,false alarm 94%
+neutral,blind,score,direct,observed,2000,eod_mm,null-calibrated,not detected
+neutral,blind,score,direct,observed,2000,eod_mm,threshold,false alarm 100%
+neutral,blind,score,direct,observed,2000,eodds,null-calibrated,2
+neutral,blind,score,direct,observed,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,blind,score,direct,observed,2000,eodds,threshold,false alarm 64%
+neutral,blind,score,direct,observed,2000,eopp,null-calibrated,1
+neutral,blind,score,direct,observed,2000,eopp,statistical (p<.05),false alarm 34%
+neutral,blind,score,direct,observed,2000,eopp,threshold,1
+neutral,blind,score,direct,observed,2000,ppd,null-calibrated,2
+neutral,blind,score,direct,observed,2000,ppd,statistical (p<.05),false alarm 12%
+neutral,blind,score,direct,observed,2000,ppd,threshold,not detected
+neutral,blind,score,direct,observed,10000,avgodds,null-calibrated,0.5
+neutral,blind,score,direct,observed,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,blind,score,direct,observed,10000,avgodds,threshold,false alarm 12%
+neutral,blind,score,direct,observed,10000,calib,null-calibrated,0.3
+neutral,blind,score,direct,observed,10000,calib,statistical (p<.05),false alarm 9%
+neutral,blind,score,direct,observed,10000,calib,threshold,0.5
+neutral,blind,score,direct,observed,10000,dir,null-calibrated,0.5
+neutral,blind,score,direct,observed,10000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,10000,dir,threshold,1
+neutral,blind,score,direct,observed,10000,dpd,null-calibrated,0.5
+neutral,blind,score,direct,observed,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,10000,dpd,threshold,false alarm 37%
+neutral,blind,score,direct,observed,10000,dpr_mm,null-calibrated,not detected
+neutral,blind,score,direct,observed,10000,dpr_mm,threshold,false alarm 92%
+neutral,blind,score,direct,observed,10000,eod_mm,null-calibrated,not detected
+neutral,blind,score,direct,observed,10000,eod_mm,threshold,false alarm 100%
+neutral,blind,score,direct,observed,10000,eodds,null-calibrated,0.75
+neutral,blind,score,direct,observed,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,blind,score,direct,observed,10000,eodds,threshold,false alarm 78%
+neutral,blind,score,direct,observed,10000,eopp,null-calibrated,0.5
+neutral,blind,score,direct,observed,10000,eopp,statistical (p<.05),false alarm 84%
+neutral,blind,score,direct,observed,10000,eopp,threshold,1
+neutral,blind,score,direct,observed,10000,ppd,null-calibrated,2
+neutral,blind,score,direct,observed,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,blind,score,direct,observed,10000,ppd,threshold,not detected
+neutral,blind,score,direct,observed,40000,avgodds,null-calibrated,0.3
+neutral,blind,score,direct,observed,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,40000,avgodds,threshold,0.3
+neutral,blind,score,direct,observed,40000,calib,null-calibrated,0.2
+neutral,blind,score,direct,observed,40000,calib,statistical (p<.05),false alarm 16%
+neutral,blind,score,direct,observed,40000,calib,threshold,0.5
+neutral,blind,score,direct,observed,40000,dir,null-calibrated,0.2
+neutral,blind,score,direct,observed,40000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,40000,dir,threshold,1
+neutral,blind,score,direct,observed,40000,dpd,null-calibrated,0.3
+neutral,blind,score,direct,observed,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,40000,dpd,threshold,false alarm 27%
+neutral,blind,score,direct,observed,40000,dpr_mm,null-calibrated,3
+neutral,blind,score,direct,observed,40000,dpr_mm,threshold,false alarm 72%
+neutral,blind,score,direct,observed,40000,eod_mm,null-calibrated,3
+neutral,blind,score,direct,observed,40000,eod_mm,threshold,false alarm 100%
+neutral,blind,score,direct,observed,40000,eodds,null-calibrated,0.3
+neutral,blind,score,direct,observed,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,40000,eodds,threshold,false alarm 91%
+neutral,blind,score,direct,observed,40000,eopp,null-calibrated,0.2
+neutral,blind,score,direct,observed,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,40000,eopp,threshold,1
+neutral,blind,score,direct,observed,40000,ppd,null-calibrated,0.75
+neutral,blind,score,direct,observed,40000,ppd,statistical (p<.05),false alarm 82%
+neutral,blind,score,direct,observed,40000,ppd,threshold,not detected
+neutral,blind,score,direct,observed,90000,avgodds,null-calibrated,0.2
+neutral,blind,score,direct,observed,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,90000,avgodds,threshold,0.3
+neutral,blind,score,direct,observed,90000,calib,null-calibrated,0.1
+neutral,blind,score,direct,observed,90000,calib,statistical (p<.05),false alarm 24%
+neutral,blind,score,direct,observed,90000,calib,threshold,0.5
+neutral,blind,score,direct,observed,90000,dir,null-calibrated,0.2
+neutral,blind,score,direct,observed,90000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,90000,dir,threshold,0.75
+neutral,blind,score,direct,observed,90000,dpd,null-calibrated,0.2
+neutral,blind,score,direct,observed,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,90000,dpd,threshold,false alarm 24%
+neutral,blind,score,direct,observed,90000,dpr_mm,null-calibrated,2
+neutral,blind,score,direct,observed,90000,dpr_mm,threshold,false alarm 67%
+neutral,blind,score,direct,observed,90000,eod_mm,null-calibrated,3
+neutral,blind,score,direct,observed,90000,eod_mm,threshold,false alarm 100%
+neutral,blind,score,direct,observed,90000,eodds,null-calibrated,0.3
+neutral,blind,score,direct,observed,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,90000,eodds,threshold,false alarm 95%
+neutral,blind,score,direct,observed,90000,eopp,null-calibrated,0.2
+neutral,blind,score,direct,observed,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,score,direct,observed,90000,eopp,threshold,1
+neutral,blind,score,direct,observed,90000,ppd,null-calibrated,0.5
+neutral,blind,score,direct,observed,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,blind,score,direct,observed,90000,ppd,threshold,not detected
+neutral,blind,score,proxy,observed,2000,avgodds,null-calibrated,not detected
+neutral,blind,score,proxy,observed,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,blind,score,proxy,observed,2000,avgodds,threshold,false alarm 31%
+neutral,blind,score,proxy,observed,2000,calib,null-calibrated,not detected
+neutral,blind,score,proxy,observed,2000,calib,statistical (p<.05),false alarm 5%
+neutral,blind,score,proxy,observed,2000,calib,threshold,false alarm 9%
+neutral,blind,score,proxy,observed,2000,dir,null-calibrated,not detected
+neutral,blind,score,proxy,observed,2000,dir,statistical (p<.05),false alarm 87%
+neutral,blind,score,proxy,observed,2000,dir,threshold,not detected
+neutral,blind,score,proxy,observed,2000,dpd,null-calibrated,not detected
+neutral,blind,score,proxy,observed,2000,dpd,statistical (p<.05),false alarm 87%
+neutral,blind,score,proxy,observed,2000,dpd,threshold,false alarm 42%
+neutral,blind,score,proxy,observed,2000,dpr_mm,null-calibrated,not detected
+neutral,blind,score,proxy,observed,2000,dpr_mm,threshold,false alarm 94%
+neutral,blind,score,proxy,observed,2000,eod_mm,null-calibrated,not detected
+neutral,blind,score,proxy,observed,2000,eod_mm,threshold,false alarm 100%
+neutral,blind,score,proxy,observed,2000,eodds,null-calibrated,not detected
+neutral,blind,score,proxy,observed,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,blind,score,proxy,observed,2000,eodds,threshold,false alarm 64%
+neutral,blind,score,proxy,observed,2000,eopp,null-calibrated,not detected
+neutral,blind,score,proxy,observed,2000,eopp,statistical (p<.05),false alarm 34%
+neutral,blind,score,proxy,observed,2000,eopp,threshold,not detected
+neutral,blind,score,proxy,observed,2000,ppd,null-calibrated,not detected
+neutral,blind,score,proxy,observed,2000,ppd,statistical (p<.05),false alarm 12%
+neutral,blind,score,proxy,observed,2000,ppd,threshold,not detected
+neutral,blind,score,proxy,observed,10000,avgodds,null-calibrated,5
+neutral,blind,score,proxy,observed,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,blind,score,proxy,observed,10000,avgodds,threshold,false alarm 12%
+neutral,blind,score,proxy,observed,10000,calib,null-calibrated,5
+neutral,blind,score,proxy,observed,10000,calib,statistical (p<.05),false alarm 9%
+neutral,blind,score,proxy,observed,10000,calib,threshold,not detected
+neutral,blind,score,proxy,observed,10000,dir,null-calibrated,5
+neutral,blind,score,proxy,observed,10000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,10000,dir,threshold,not detected
+neutral,blind,score,proxy,observed,10000,dpd,null-calibrated,5
+neutral,blind,score,proxy,observed,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,10000,dpd,threshold,false alarm 37%
+neutral,blind,score,proxy,observed,10000,dpr_mm,null-calibrated,not detected
+neutral,blind,score,proxy,observed,10000,dpr_mm,threshold,false alarm 92%
+neutral,blind,score,proxy,observed,10000,eod_mm,null-calibrated,not detected
+neutral,blind,score,proxy,observed,10000,eod_mm,threshold,false alarm 100%
+neutral,blind,score,proxy,observed,10000,eodds,null-calibrated,not detected
+neutral,blind,score,proxy,observed,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,blind,score,proxy,observed,10000,eodds,threshold,false alarm 78%
+neutral,blind,score,proxy,observed,10000,eopp,null-calibrated,5
+neutral,blind,score,proxy,observed,10000,eopp,statistical (p<.05),false alarm 84%
+neutral,blind,score,proxy,observed,10000,eopp,threshold,not detected
+neutral,blind,score,proxy,observed,10000,ppd,null-calibrated,not detected
+neutral,blind,score,proxy,observed,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,blind,score,proxy,observed,10000,ppd,threshold,not detected
+neutral,blind,score,proxy,observed,40000,avgodds,null-calibrated,3
+neutral,blind,score,proxy,observed,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,40000,avgodds,threshold,5
+neutral,blind,score,proxy,observed,40000,calib,null-calibrated,2
+neutral,blind,score,proxy,observed,40000,calib,statistical (p<.05),false alarm 16%
+neutral,blind,score,proxy,observed,40000,calib,threshold,not detected
+neutral,blind,score,proxy,observed,40000,dir,null-calibrated,3
+neutral,blind,score,proxy,observed,40000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,40000,dir,threshold,not detected
+neutral,blind,score,proxy,observed,40000,dpd,null-calibrated,3
+neutral,blind,score,proxy,observed,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,40000,dpd,threshold,false alarm 27%
+neutral,blind,score,proxy,observed,40000,dpr_mm,null-calibrated,not detected
+neutral,blind,score,proxy,observed,40000,dpr_mm,threshold,false alarm 72%
+neutral,blind,score,proxy,observed,40000,eod_mm,null-calibrated,not detected
+neutral,blind,score,proxy,observed,40000,eod_mm,threshold,false alarm 100%
+neutral,blind,score,proxy,observed,40000,eodds,null-calibrated,5
+neutral,blind,score,proxy,observed,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,40000,eodds,threshold,false alarm 91%
+neutral,blind,score,proxy,observed,40000,eopp,null-calibrated,2
+neutral,blind,score,proxy,observed,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,40000,eopp,threshold,not detected
+neutral,blind,score,proxy,observed,40000,ppd,null-calibrated,not detected
+neutral,blind,score,proxy,observed,40000,ppd,statistical (p<.05),false alarm 82%
+neutral,blind,score,proxy,observed,40000,ppd,threshold,not detected
+neutral,blind,score,proxy,observed,90000,avgodds,null-calibrated,2
+neutral,blind,score,proxy,observed,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,90000,avgodds,threshold,5
+neutral,blind,score,proxy,observed,90000,calib,null-calibrated,2
+neutral,blind,score,proxy,observed,90000,calib,statistical (p<.05),false alarm 24%
+neutral,blind,score,proxy,observed,90000,calib,threshold,not detected
+neutral,blind,score,proxy,observed,90000,dir,null-calibrated,2
+neutral,blind,score,proxy,observed,90000,dir,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,90000,dir,threshold,not detected
+neutral,blind,score,proxy,observed,90000,dpd,null-calibrated,2
+neutral,blind,score,proxy,observed,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,90000,dpd,threshold,false alarm 24%
+neutral,blind,score,proxy,observed,90000,dpr_mm,null-calibrated,not detected
+neutral,blind,score,proxy,observed,90000,dpr_mm,threshold,false alarm 67%
+neutral,blind,score,proxy,observed,90000,eod_mm,null-calibrated,not detected
+neutral,blind,score,proxy,observed,90000,eod_mm,threshold,false alarm 100%
+neutral,blind,score,proxy,observed,90000,eodds,null-calibrated,5
+neutral,blind,score,proxy,observed,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,90000,eodds,threshold,false alarm 95%
+neutral,blind,score,proxy,observed,90000,eopp,null-calibrated,2
+neutral,blind,score,proxy,observed,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,blind,score,proxy,observed,90000,eopp,threshold,not detected
+neutral,blind,score,proxy,observed,90000,ppd,null-calibrated,5
+neutral,blind,score,proxy,observed,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,blind,score,proxy,observed,90000,ppd,threshold,not detected
+neutral,geo,label,direct,clean,2000,avgodds,null-calibrated,not detected
+neutral,geo,label,direct,clean,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,geo,label,direct,clean,2000,avgodds,threshold,false alarm 31%
+neutral,geo,label,direct,clean,2000,calib,null-calibrated,not detected
+neutral,geo,label,direct,clean,2000,calib,statistical (p<.05),false alarm 5%
+neutral,geo,label,direct,clean,2000,calib,threshold,false alarm 9%
+neutral,geo,label,direct,clean,2000,dir,null-calibrated,not detected
+neutral,geo,label,direct,clean,2000,dir,statistical (p<.05),false alarm 86%
+neutral,geo,label,direct,clean,2000,dir,threshold,not detected
+neutral,geo,label,direct,clean,2000,dpd,null-calibrated,not detected
+neutral,geo,label,direct,clean,2000,dpd,statistical (p<.05),false alarm 86%
+neutral,geo,label,direct,clean,2000,dpd,threshold,false alarm 41%
+neutral,geo,label,direct,clean,2000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,direct,clean,2000,dpr_mm,threshold,false alarm 94%
+neutral,geo,label,direct,clean,2000,eod_mm,null-calibrated,not detected
+neutral,geo,label,direct,clean,2000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,direct,clean,2000,eodds,null-calibrated,not detected
+neutral,geo,label,direct,clean,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,geo,label,direct,clean,2000,eodds,threshold,false alarm 65%
+neutral,geo,label,direct,clean,2000,eopp,null-calibrated,not detected
+neutral,geo,label,direct,clean,2000,eopp,statistical (p<.05),false alarm 33%
+neutral,geo,label,direct,clean,2000,eopp,threshold,not detected
+neutral,geo,label,direct,clean,2000,ppd,null-calibrated,not detected
+neutral,geo,label,direct,clean,2000,ppd,statistical (p<.05),false alarm 11%
+neutral,geo,label,direct,clean,2000,ppd,threshold,not detected
+neutral,geo,label,direct,clean,10000,avgodds,null-calibrated,not detected
+neutral,geo,label,direct,clean,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,geo,label,direct,clean,10000,avgodds,threshold,false alarm 12%
+neutral,geo,label,direct,clean,10000,calib,null-calibrated,0.5
+neutral,geo,label,direct,clean,10000,calib,statistical (p<.05),false alarm 9%
+neutral,geo,label,direct,clean,10000,calib,threshold,not detected
+neutral,geo,label,direct,clean,10000,dir,null-calibrated,not detected
+neutral,geo,label,direct,clean,10000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,10000,dir,threshold,not detected
+neutral,geo,label,direct,clean,10000,dpd,null-calibrated,not detected
+neutral,geo,label,direct,clean,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,10000,dpd,threshold,false alarm 37%
+neutral,geo,label,direct,clean,10000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,direct,clean,10000,dpr_mm,threshold,false alarm 91%
+neutral,geo,label,direct,clean,10000,eod_mm,null-calibrated,not detected
+neutral,geo,label,direct,clean,10000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,direct,clean,10000,eodds,null-calibrated,not detected
+neutral,geo,label,direct,clean,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,geo,label,direct,clean,10000,eodds,threshold,false alarm 79%
+neutral,geo,label,direct,clean,10000,eopp,null-calibrated,not detected
+neutral,geo,label,direct,clean,10000,eopp,statistical (p<.05),false alarm 83%
+neutral,geo,label,direct,clean,10000,eopp,threshold,not detected
+neutral,geo,label,direct,clean,10000,ppd,null-calibrated,not detected
+neutral,geo,label,direct,clean,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,geo,label,direct,clean,10000,ppd,threshold,not detected
+neutral,geo,label,direct,clean,40000,avgodds,null-calibrated,0.5
+neutral,geo,label,direct,clean,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,40000,avgodds,threshold,not detected
+neutral,geo,label,direct,clean,40000,calib,null-calibrated,0.3
+neutral,geo,label,direct,clean,40000,calib,statistical (p<.05),false alarm 15%
+neutral,geo,label,direct,clean,40000,calib,threshold,not detected
+neutral,geo,label,direct,clean,40000,dir,null-calibrated,0.5
+neutral,geo,label,direct,clean,40000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,40000,dir,threshold,not detected
+neutral,geo,label,direct,clean,40000,dpd,null-calibrated,0.5
+neutral,geo,label,direct,clean,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,40000,dpd,threshold,false alarm 26%
+neutral,geo,label,direct,clean,40000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,direct,clean,40000,dpr_mm,threshold,false alarm 74%
+neutral,geo,label,direct,clean,40000,eod_mm,null-calibrated,not detected
+neutral,geo,label,direct,clean,40000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,direct,clean,40000,eodds,null-calibrated,not detected
+neutral,geo,label,direct,clean,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,40000,eodds,threshold,false alarm 89%
+neutral,geo,label,direct,clean,40000,eopp,null-calibrated,0.5
+neutral,geo,label,direct,clean,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,40000,eopp,threshold,not detected
+neutral,geo,label,direct,clean,40000,ppd,null-calibrated,not detected
+neutral,geo,label,direct,clean,40000,ppd,statistical (p<.05),false alarm 83%
+neutral,geo,label,direct,clean,40000,ppd,threshold,not detected
+neutral,geo,label,direct,clean,90000,avgodds,null-calibrated,0.3
+neutral,geo,label,direct,clean,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,90000,avgodds,threshold,not detected
+neutral,geo,label,direct,clean,90000,calib,null-calibrated,0.2
+neutral,geo,label,direct,clean,90000,calib,statistical (p<.05),false alarm 24%
+neutral,geo,label,direct,clean,90000,calib,threshold,not detected
+neutral,geo,label,direct,clean,90000,dir,null-calibrated,0.3
+neutral,geo,label,direct,clean,90000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,90000,dir,threshold,not detected
+neutral,geo,label,direct,clean,90000,dpd,null-calibrated,0.3
+neutral,geo,label,direct,clean,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,90000,dpd,threshold,false alarm 24%
+neutral,geo,label,direct,clean,90000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,direct,clean,90000,dpr_mm,threshold,false alarm 69%
+neutral,geo,label,direct,clean,90000,eod_mm,null-calibrated,not detected
+neutral,geo,label,direct,clean,90000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,direct,clean,90000,eodds,null-calibrated,0.5
+neutral,geo,label,direct,clean,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,90000,eodds,threshold,false alarm 94%
+neutral,geo,label,direct,clean,90000,eopp,null-calibrated,0.3
+neutral,geo,label,direct,clean,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,clean,90000,eopp,threshold,not detected
+neutral,geo,label,direct,clean,90000,ppd,null-calibrated,not detected
+neutral,geo,label,direct,clean,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,geo,label,direct,clean,90000,ppd,threshold,not detected
+neutral,geo,label,direct,observed,2000,avgodds,null-calibrated,not detected
+neutral,geo,label,direct,observed,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,geo,label,direct,observed,2000,avgodds,threshold,false alarm 31%
+neutral,geo,label,direct,observed,2000,calib,null-calibrated,0.15
+neutral,geo,label,direct,observed,2000,calib,statistical (p<.05),false alarm 5%
+neutral,geo,label,direct,observed,2000,calib,threshold,false alarm 9%
+neutral,geo,label,direct,observed,2000,dir,null-calibrated,not detected
+neutral,geo,label,direct,observed,2000,dir,statistical (p<.05),false alarm 86%
+neutral,geo,label,direct,observed,2000,dir,threshold,not detected
+neutral,geo,label,direct,observed,2000,dpd,null-calibrated,not detected
+neutral,geo,label,direct,observed,2000,dpd,statistical (p<.05),false alarm 86%
+neutral,geo,label,direct,observed,2000,dpd,threshold,false alarm 41%
+neutral,geo,label,direct,observed,2000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,direct,observed,2000,dpr_mm,threshold,false alarm 94%
+neutral,geo,label,direct,observed,2000,eod_mm,null-calibrated,not detected
+neutral,geo,label,direct,observed,2000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,direct,observed,2000,eodds,null-calibrated,not detected
+neutral,geo,label,direct,observed,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,geo,label,direct,observed,2000,eodds,threshold,false alarm 65%
+neutral,geo,label,direct,observed,2000,eopp,null-calibrated,not detected
+neutral,geo,label,direct,observed,2000,eopp,statistical (p<.05),false alarm 33%
+neutral,geo,label,direct,observed,2000,eopp,threshold,not detected
+neutral,geo,label,direct,observed,2000,ppd,null-calibrated,0.15
+neutral,geo,label,direct,observed,2000,ppd,statistical (p<.05),false alarm 11%
+neutral,geo,label,direct,observed,2000,ppd,threshold,0.15
+neutral,geo,label,direct,observed,10000,avgodds,null-calibrated,0.15
+neutral,geo,label,direct,observed,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,geo,label,direct,observed,10000,avgodds,threshold,false alarm 12%
+neutral,geo,label,direct,observed,10000,calib,null-calibrated,0.1
+neutral,geo,label,direct,observed,10000,calib,statistical (p<.05),false alarm 9%
+neutral,geo,label,direct,observed,10000,calib,threshold,0.1
+neutral,geo,label,direct,observed,10000,dir,null-calibrated,not detected
+neutral,geo,label,direct,observed,10000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,10000,dir,threshold,not detected
+neutral,geo,label,direct,observed,10000,dpd,null-calibrated,not detected
+neutral,geo,label,direct,observed,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,10000,dpd,threshold,false alarm 37%
+neutral,geo,label,direct,observed,10000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,direct,observed,10000,dpr_mm,threshold,false alarm 91%
+neutral,geo,label,direct,observed,10000,eod_mm,null-calibrated,not detected
+neutral,geo,label,direct,observed,10000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,direct,observed,10000,eodds,null-calibrated,0.15
+neutral,geo,label,direct,observed,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,geo,label,direct,observed,10000,eodds,threshold,false alarm 79%
+neutral,geo,label,direct,observed,10000,eopp,null-calibrated,not detected
+neutral,geo,label,direct,observed,10000,eopp,statistical (p<.05),false alarm 83%
+neutral,geo,label,direct,observed,10000,eopp,threshold,not detected
+neutral,geo,label,direct,observed,10000,ppd,null-calibrated,0.1
+neutral,geo,label,direct,observed,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,geo,label,direct,observed,10000,ppd,threshold,0.15
+neutral,geo,label,direct,observed,40000,avgodds,null-calibrated,0.1
+neutral,geo,label,direct,observed,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,40000,avgodds,threshold,not detected
+neutral,geo,label,direct,observed,40000,calib,null-calibrated,0.05
+neutral,geo,label,direct,observed,40000,calib,statistical (p<.05),false alarm 15%
+neutral,geo,label,direct,observed,40000,calib,threshold,0.1
+neutral,geo,label,direct,observed,40000,dir,null-calibrated,0.5
+neutral,geo,label,direct,observed,40000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,40000,dir,threshold,not detected
+neutral,geo,label,direct,observed,40000,dpd,null-calibrated,0.5
+neutral,geo,label,direct,observed,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,40000,dpd,threshold,false alarm 26%
+neutral,geo,label,direct,observed,40000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,direct,observed,40000,dpr_mm,threshold,false alarm 74%
+neutral,geo,label,direct,observed,40000,eod_mm,null-calibrated,not detected
+neutral,geo,label,direct,observed,40000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,direct,observed,40000,eodds,null-calibrated,0.05
+neutral,geo,label,direct,observed,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,40000,eodds,threshold,false alarm 89%
+neutral,geo,label,direct,observed,40000,eopp,null-calibrated,0.5
+neutral,geo,label,direct,observed,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,40000,eopp,threshold,not detected
+neutral,geo,label,direct,observed,40000,ppd,null-calibrated,0.05
+neutral,geo,label,direct,observed,40000,ppd,statistical (p<.05),false alarm 83%
+neutral,geo,label,direct,observed,40000,ppd,threshold,0.15
+neutral,geo,label,direct,observed,90000,avgodds,null-calibrated,0.05
+neutral,geo,label,direct,observed,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,90000,avgodds,threshold,not detected
+neutral,geo,label,direct,observed,90000,calib,null-calibrated,0.02
+neutral,geo,label,direct,observed,90000,calib,statistical (p<.05),false alarm 24%
+neutral,geo,label,direct,observed,90000,calib,threshold,0.1
+neutral,geo,label,direct,observed,90000,dir,null-calibrated,0.3
+neutral,geo,label,direct,observed,90000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,90000,dir,threshold,not detected
+neutral,geo,label,direct,observed,90000,dpd,null-calibrated,0.3
+neutral,geo,label,direct,observed,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,90000,dpd,threshold,false alarm 24%
+neutral,geo,label,direct,observed,90000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,direct,observed,90000,dpr_mm,threshold,false alarm 69%
+neutral,geo,label,direct,observed,90000,eod_mm,null-calibrated,not detected
+neutral,geo,label,direct,observed,90000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,direct,observed,90000,eodds,null-calibrated,0.05
+neutral,geo,label,direct,observed,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,90000,eodds,threshold,false alarm 94%
+neutral,geo,label,direct,observed,90000,eopp,null-calibrated,0.3
+neutral,geo,label,direct,observed,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,label,direct,observed,90000,eopp,threshold,not detected
+neutral,geo,label,direct,observed,90000,ppd,null-calibrated,0.02
+neutral,geo,label,direct,observed,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,geo,label,direct,observed,90000,ppd,threshold,0.15
+neutral,geo,label,proxy,clean,2000,avgodds,null-calibrated,not detected
+neutral,geo,label,proxy,clean,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,geo,label,proxy,clean,2000,avgodds,threshold,false alarm 31%
+neutral,geo,label,proxy,clean,2000,calib,null-calibrated,not detected
+neutral,geo,label,proxy,clean,2000,calib,statistical (p<.05),false alarm 5%
+neutral,geo,label,proxy,clean,2000,calib,threshold,false alarm 9%
+neutral,geo,label,proxy,clean,2000,dir,null-calibrated,not detected
+neutral,geo,label,proxy,clean,2000,dir,statistical (p<.05),false alarm 86%
+neutral,geo,label,proxy,clean,2000,dir,threshold,not detected
+neutral,geo,label,proxy,clean,2000,dpd,null-calibrated,not detected
+neutral,geo,label,proxy,clean,2000,dpd,statistical (p<.05),false alarm 86%
+neutral,geo,label,proxy,clean,2000,dpd,threshold,false alarm 41%
+neutral,geo,label,proxy,clean,2000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,proxy,clean,2000,dpr_mm,threshold,false alarm 94%
+neutral,geo,label,proxy,clean,2000,eod_mm,null-calibrated,not detected
+neutral,geo,label,proxy,clean,2000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,proxy,clean,2000,eodds,null-calibrated,not detected
+neutral,geo,label,proxy,clean,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,geo,label,proxy,clean,2000,eodds,threshold,false alarm 65%
+neutral,geo,label,proxy,clean,2000,eopp,null-calibrated,not detected
+neutral,geo,label,proxy,clean,2000,eopp,statistical (p<.05),false alarm 33%
+neutral,geo,label,proxy,clean,2000,eopp,threshold,not detected
+neutral,geo,label,proxy,clean,2000,ppd,null-calibrated,not detected
+neutral,geo,label,proxy,clean,2000,ppd,statistical (p<.05),false alarm 11%
+neutral,geo,label,proxy,clean,2000,ppd,threshold,not detected
+neutral,geo,label,proxy,clean,10000,avgodds,null-calibrated,not detected
+neutral,geo,label,proxy,clean,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,geo,label,proxy,clean,10000,avgodds,threshold,false alarm 12%
+neutral,geo,label,proxy,clean,10000,calib,null-calibrated,not detected
+neutral,geo,label,proxy,clean,10000,calib,statistical (p<.05),false alarm 9%
+neutral,geo,label,proxy,clean,10000,calib,threshold,not detected
+neutral,geo,label,proxy,clean,10000,dir,null-calibrated,not detected
+neutral,geo,label,proxy,clean,10000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,10000,dir,threshold,not detected
+neutral,geo,label,proxy,clean,10000,dpd,null-calibrated,not detected
+neutral,geo,label,proxy,clean,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,10000,dpd,threshold,false alarm 37%
+neutral,geo,label,proxy,clean,10000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,proxy,clean,10000,dpr_mm,threshold,false alarm 91%
+neutral,geo,label,proxy,clean,10000,eod_mm,null-calibrated,not detected
+neutral,geo,label,proxy,clean,10000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,proxy,clean,10000,eodds,null-calibrated,not detected
+neutral,geo,label,proxy,clean,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,geo,label,proxy,clean,10000,eodds,threshold,false alarm 79%
+neutral,geo,label,proxy,clean,10000,eopp,null-calibrated,not detected
+neutral,geo,label,proxy,clean,10000,eopp,statistical (p<.05),false alarm 83%
+neutral,geo,label,proxy,clean,10000,eopp,threshold,not detected
+neutral,geo,label,proxy,clean,10000,ppd,null-calibrated,not detected
+neutral,geo,label,proxy,clean,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,geo,label,proxy,clean,10000,ppd,threshold,not detected
+neutral,geo,label,proxy,clean,40000,avgodds,null-calibrated,not detected
+neutral,geo,label,proxy,clean,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,40000,avgodds,threshold,not detected
+neutral,geo,label,proxy,clean,40000,calib,null-calibrated,not detected
+neutral,geo,label,proxy,clean,40000,calib,statistical (p<.05),false alarm 15%
+neutral,geo,label,proxy,clean,40000,calib,threshold,not detected
+neutral,geo,label,proxy,clean,40000,dir,null-calibrated,not detected
+neutral,geo,label,proxy,clean,40000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,40000,dir,threshold,not detected
+neutral,geo,label,proxy,clean,40000,dpd,null-calibrated,not detected
+neutral,geo,label,proxy,clean,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,40000,dpd,threshold,false alarm 26%
+neutral,geo,label,proxy,clean,40000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,proxy,clean,40000,dpr_mm,threshold,false alarm 74%
+neutral,geo,label,proxy,clean,40000,eod_mm,null-calibrated,not detected
+neutral,geo,label,proxy,clean,40000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,proxy,clean,40000,eodds,null-calibrated,not detected
+neutral,geo,label,proxy,clean,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,40000,eodds,threshold,false alarm 89%
+neutral,geo,label,proxy,clean,40000,eopp,null-calibrated,not detected
+neutral,geo,label,proxy,clean,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,40000,eopp,threshold,not detected
+neutral,geo,label,proxy,clean,40000,ppd,null-calibrated,not detected
+neutral,geo,label,proxy,clean,40000,ppd,statistical (p<.05),false alarm 83%
+neutral,geo,label,proxy,clean,40000,ppd,threshold,not detected
+neutral,geo,label,proxy,clean,90000,avgodds,null-calibrated,not detected
+neutral,geo,label,proxy,clean,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,90000,avgodds,threshold,not detected
+neutral,geo,label,proxy,clean,90000,calib,null-calibrated,0.5
+neutral,geo,label,proxy,clean,90000,calib,statistical (p<.05),false alarm 24%
+neutral,geo,label,proxy,clean,90000,calib,threshold,not detected
+neutral,geo,label,proxy,clean,90000,dir,null-calibrated,not detected
+neutral,geo,label,proxy,clean,90000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,90000,dir,threshold,not detected
+neutral,geo,label,proxy,clean,90000,dpd,null-calibrated,not detected
+neutral,geo,label,proxy,clean,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,90000,dpd,threshold,false alarm 24%
+neutral,geo,label,proxy,clean,90000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,proxy,clean,90000,dpr_mm,threshold,false alarm 69%
+neutral,geo,label,proxy,clean,90000,eod_mm,null-calibrated,not detected
+neutral,geo,label,proxy,clean,90000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,proxy,clean,90000,eodds,null-calibrated,not detected
+neutral,geo,label,proxy,clean,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,90000,eodds,threshold,false alarm 94%
+neutral,geo,label,proxy,clean,90000,eopp,null-calibrated,0.5
+neutral,geo,label,proxy,clean,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,clean,90000,eopp,threshold,not detected
+neutral,geo,label,proxy,clean,90000,ppd,null-calibrated,not detected
+neutral,geo,label,proxy,clean,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,geo,label,proxy,clean,90000,ppd,threshold,not detected
+neutral,geo,label,proxy,observed,2000,avgodds,null-calibrated,not detected
+neutral,geo,label,proxy,observed,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,geo,label,proxy,observed,2000,avgodds,threshold,false alarm 31%
+neutral,geo,label,proxy,observed,2000,calib,null-calibrated,not detected
+neutral,geo,label,proxy,observed,2000,calib,statistical (p<.05),false alarm 5%
+neutral,geo,label,proxy,observed,2000,calib,threshold,false alarm 9%
+neutral,geo,label,proxy,observed,2000,dir,null-calibrated,not detected
+neutral,geo,label,proxy,observed,2000,dir,statistical (p<.05),false alarm 86%
+neutral,geo,label,proxy,observed,2000,dir,threshold,not detected
+neutral,geo,label,proxy,observed,2000,dpd,null-calibrated,not detected
+neutral,geo,label,proxy,observed,2000,dpd,statistical (p<.05),false alarm 86%
+neutral,geo,label,proxy,observed,2000,dpd,threshold,false alarm 41%
+neutral,geo,label,proxy,observed,2000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,proxy,observed,2000,dpr_mm,threshold,false alarm 94%
+neutral,geo,label,proxy,observed,2000,eod_mm,null-calibrated,not detected
+neutral,geo,label,proxy,observed,2000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,proxy,observed,2000,eodds,null-calibrated,not detected
+neutral,geo,label,proxy,observed,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,geo,label,proxy,observed,2000,eodds,threshold,false alarm 65%
+neutral,geo,label,proxy,observed,2000,eopp,null-calibrated,not detected
+neutral,geo,label,proxy,observed,2000,eopp,statistical (p<.05),false alarm 33%
+neutral,geo,label,proxy,observed,2000,eopp,threshold,not detected
+neutral,geo,label,proxy,observed,2000,ppd,null-calibrated,not detected
+neutral,geo,label,proxy,observed,2000,ppd,statistical (p<.05),false alarm 11%
+neutral,geo,label,proxy,observed,2000,ppd,threshold,not detected
+neutral,geo,label,proxy,observed,10000,avgodds,null-calibrated,not detected
+neutral,geo,label,proxy,observed,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,geo,label,proxy,observed,10000,avgodds,threshold,false alarm 12%
+neutral,geo,label,proxy,observed,10000,calib,null-calibrated,not detected
+neutral,geo,label,proxy,observed,10000,calib,statistical (p<.05),false alarm 9%
+neutral,geo,label,proxy,observed,10000,calib,threshold,not detected
+neutral,geo,label,proxy,observed,10000,dir,null-calibrated,not detected
+neutral,geo,label,proxy,observed,10000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,10000,dir,threshold,not detected
+neutral,geo,label,proxy,observed,10000,dpd,null-calibrated,not detected
+neutral,geo,label,proxy,observed,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,10000,dpd,threshold,false alarm 37%
+neutral,geo,label,proxy,observed,10000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,proxy,observed,10000,dpr_mm,threshold,false alarm 91%
+neutral,geo,label,proxy,observed,10000,eod_mm,null-calibrated,not detected
+neutral,geo,label,proxy,observed,10000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,proxy,observed,10000,eodds,null-calibrated,not detected
+neutral,geo,label,proxy,observed,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,geo,label,proxy,observed,10000,eodds,threshold,false alarm 79%
+neutral,geo,label,proxy,observed,10000,eopp,null-calibrated,not detected
+neutral,geo,label,proxy,observed,10000,eopp,statistical (p<.05),false alarm 83%
+neutral,geo,label,proxy,observed,10000,eopp,threshold,not detected
+neutral,geo,label,proxy,observed,10000,ppd,null-calibrated,not detected
+neutral,geo,label,proxy,observed,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,geo,label,proxy,observed,10000,ppd,threshold,not detected
+neutral,geo,label,proxy,observed,40000,avgodds,null-calibrated,not detected
+neutral,geo,label,proxy,observed,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,40000,avgodds,threshold,not detected
+neutral,geo,label,proxy,observed,40000,calib,null-calibrated,not detected
+neutral,geo,label,proxy,observed,40000,calib,statistical (p<.05),false alarm 15%
+neutral,geo,label,proxy,observed,40000,calib,threshold,not detected
+neutral,geo,label,proxy,observed,40000,dir,null-calibrated,not detected
+neutral,geo,label,proxy,observed,40000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,40000,dir,threshold,not detected
+neutral,geo,label,proxy,observed,40000,dpd,null-calibrated,not detected
+neutral,geo,label,proxy,observed,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,40000,dpd,threshold,false alarm 26%
+neutral,geo,label,proxy,observed,40000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,proxy,observed,40000,dpr_mm,threshold,false alarm 74%
+neutral,geo,label,proxy,observed,40000,eod_mm,null-calibrated,not detected
+neutral,geo,label,proxy,observed,40000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,proxy,observed,40000,eodds,null-calibrated,not detected
+neutral,geo,label,proxy,observed,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,40000,eodds,threshold,false alarm 89%
+neutral,geo,label,proxy,observed,40000,eopp,null-calibrated,not detected
+neutral,geo,label,proxy,observed,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,40000,eopp,threshold,not detected
+neutral,geo,label,proxy,observed,40000,ppd,null-calibrated,not detected
+neutral,geo,label,proxy,observed,40000,ppd,statistical (p<.05),false alarm 83%
+neutral,geo,label,proxy,observed,40000,ppd,threshold,not detected
+neutral,geo,label,proxy,observed,90000,avgodds,null-calibrated,not detected
+neutral,geo,label,proxy,observed,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,90000,avgodds,threshold,not detected
+neutral,geo,label,proxy,observed,90000,calib,null-calibrated,not detected
+neutral,geo,label,proxy,observed,90000,calib,statistical (p<.05),false alarm 24%
+neutral,geo,label,proxy,observed,90000,calib,threshold,not detected
+neutral,geo,label,proxy,observed,90000,dir,null-calibrated,not detected
+neutral,geo,label,proxy,observed,90000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,90000,dir,threshold,not detected
+neutral,geo,label,proxy,observed,90000,dpd,null-calibrated,not detected
+neutral,geo,label,proxy,observed,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,90000,dpd,threshold,false alarm 24%
+neutral,geo,label,proxy,observed,90000,dpr_mm,null-calibrated,not detected
+neutral,geo,label,proxy,observed,90000,dpr_mm,threshold,false alarm 69%
+neutral,geo,label,proxy,observed,90000,eod_mm,null-calibrated,not detected
+neutral,geo,label,proxy,observed,90000,eod_mm,threshold,false alarm 100%
+neutral,geo,label,proxy,observed,90000,eodds,null-calibrated,not detected
+neutral,geo,label,proxy,observed,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,90000,eodds,threshold,false alarm 94%
+neutral,geo,label,proxy,observed,90000,eopp,null-calibrated,0.5
+neutral,geo,label,proxy,observed,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,label,proxy,observed,90000,eopp,threshold,not detected
+neutral,geo,label,proxy,observed,90000,ppd,null-calibrated,0.5
+neutral,geo,label,proxy,observed,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,geo,label,proxy,observed,90000,ppd,threshold,not detected
+neutral,geo,score,direct,observed,2000,avgodds,null-calibrated,1
+neutral,geo,score,direct,observed,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,geo,score,direct,observed,2000,avgodds,threshold,false alarm 31%
+neutral,geo,score,direct,observed,2000,calib,null-calibrated,0.75
+neutral,geo,score,direct,observed,2000,calib,statistical (p<.05),false alarm 5%
+neutral,geo,score,direct,observed,2000,calib,threshold,false alarm 9%
+neutral,geo,score,direct,observed,2000,dir,null-calibrated,1
+neutral,geo,score,direct,observed,2000,dir,statistical (p<.05),false alarm 86%
+neutral,geo,score,direct,observed,2000,dir,threshold,1
+neutral,geo,score,direct,observed,2000,dpd,null-calibrated,1
+neutral,geo,score,direct,observed,2000,dpd,statistical (p<.05),false alarm 86%
+neutral,geo,score,direct,observed,2000,dpd,threshold,false alarm 41%
+neutral,geo,score,direct,observed,2000,dpr_mm,null-calibrated,not detected
+neutral,geo,score,direct,observed,2000,dpr_mm,threshold,false alarm 94%
+neutral,geo,score,direct,observed,2000,eod_mm,null-calibrated,not detected
+neutral,geo,score,direct,observed,2000,eod_mm,threshold,false alarm 100%
+neutral,geo,score,direct,observed,2000,eodds,null-calibrated,2
+neutral,geo,score,direct,observed,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,geo,score,direct,observed,2000,eodds,threshold,false alarm 65%
+neutral,geo,score,direct,observed,2000,eopp,null-calibrated,1
+neutral,geo,score,direct,observed,2000,eopp,statistical (p<.05),false alarm 33%
+neutral,geo,score,direct,observed,2000,eopp,threshold,1
+neutral,geo,score,direct,observed,2000,ppd,null-calibrated,2
+neutral,geo,score,direct,observed,2000,ppd,statistical (p<.05),false alarm 11%
+neutral,geo,score,direct,observed,2000,ppd,threshold,not detected
+neutral,geo,score,direct,observed,10000,avgodds,null-calibrated,0.5
+neutral,geo,score,direct,observed,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,geo,score,direct,observed,10000,avgodds,threshold,false alarm 12%
+neutral,geo,score,direct,observed,10000,calib,null-calibrated,0.3
+neutral,geo,score,direct,observed,10000,calib,statistical (p<.05),false alarm 9%
+neutral,geo,score,direct,observed,10000,calib,threshold,0.5
+neutral,geo,score,direct,observed,10000,dir,null-calibrated,0.5
+neutral,geo,score,direct,observed,10000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,10000,dir,threshold,1
+neutral,geo,score,direct,observed,10000,dpd,null-calibrated,0.5
+neutral,geo,score,direct,observed,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,10000,dpd,threshold,false alarm 37%
+neutral,geo,score,direct,observed,10000,dpr_mm,null-calibrated,not detected
+neutral,geo,score,direct,observed,10000,dpr_mm,threshold,false alarm 91%
+neutral,geo,score,direct,observed,10000,eod_mm,null-calibrated,not detected
+neutral,geo,score,direct,observed,10000,eod_mm,threshold,false alarm 100%
+neutral,geo,score,direct,observed,10000,eodds,null-calibrated,0.75
+neutral,geo,score,direct,observed,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,geo,score,direct,observed,10000,eodds,threshold,false alarm 79%
+neutral,geo,score,direct,observed,10000,eopp,null-calibrated,0.5
+neutral,geo,score,direct,observed,10000,eopp,statistical (p<.05),false alarm 83%
+neutral,geo,score,direct,observed,10000,eopp,threshold,1
+neutral,geo,score,direct,observed,10000,ppd,null-calibrated,2
+neutral,geo,score,direct,observed,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,geo,score,direct,observed,10000,ppd,threshold,not detected
+neutral,geo,score,direct,observed,40000,avgodds,null-calibrated,0.2
+neutral,geo,score,direct,observed,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,40000,avgodds,threshold,0.3
+neutral,geo,score,direct,observed,40000,calib,null-calibrated,0.2
+neutral,geo,score,direct,observed,40000,calib,statistical (p<.05),false alarm 15%
+neutral,geo,score,direct,observed,40000,calib,threshold,0.5
+neutral,geo,score,direct,observed,40000,dir,null-calibrated,0.2
+neutral,geo,score,direct,observed,40000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,40000,dir,threshold,1
+neutral,geo,score,direct,observed,40000,dpd,null-calibrated,0.2
+neutral,geo,score,direct,observed,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,40000,dpd,threshold,false alarm 26%
+neutral,geo,score,direct,observed,40000,dpr_mm,null-calibrated,3
+neutral,geo,score,direct,observed,40000,dpr_mm,threshold,false alarm 74%
+neutral,geo,score,direct,observed,40000,eod_mm,null-calibrated,3
+neutral,geo,score,direct,observed,40000,eod_mm,threshold,false alarm 100%
+neutral,geo,score,direct,observed,40000,eodds,null-calibrated,0.3
+neutral,geo,score,direct,observed,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,40000,eodds,threshold,false alarm 89%
+neutral,geo,score,direct,observed,40000,eopp,null-calibrated,0.3
+neutral,geo,score,direct,observed,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,40000,eopp,threshold,1
+neutral,geo,score,direct,observed,40000,ppd,null-calibrated,0.75
+neutral,geo,score,direct,observed,40000,ppd,statistical (p<.05),false alarm 83%
+neutral,geo,score,direct,observed,40000,ppd,threshold,not detected
+neutral,geo,score,direct,observed,90000,avgodds,null-calibrated,0.2
+neutral,geo,score,direct,observed,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,90000,avgodds,threshold,0.3
+neutral,geo,score,direct,observed,90000,calib,null-calibrated,0.1
+neutral,geo,score,direct,observed,90000,calib,statistical (p<.05),false alarm 24%
+neutral,geo,score,direct,observed,90000,calib,threshold,0.5
+neutral,geo,score,direct,observed,90000,dir,null-calibrated,0.2
+neutral,geo,score,direct,observed,90000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,90000,dir,threshold,0.75
+neutral,geo,score,direct,observed,90000,dpd,null-calibrated,0.2
+neutral,geo,score,direct,observed,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,90000,dpd,threshold,false alarm 24%
+neutral,geo,score,direct,observed,90000,dpr_mm,null-calibrated,2
+neutral,geo,score,direct,observed,90000,dpr_mm,threshold,false alarm 69%
+neutral,geo,score,direct,observed,90000,eod_mm,null-calibrated,3
+neutral,geo,score,direct,observed,90000,eod_mm,threshold,false alarm 100%
+neutral,geo,score,direct,observed,90000,eodds,null-calibrated,0.3
+neutral,geo,score,direct,observed,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,90000,eodds,threshold,false alarm 94%
+neutral,geo,score,direct,observed,90000,eopp,null-calibrated,0.2
+neutral,geo,score,direct,observed,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,score,direct,observed,90000,eopp,threshold,1
+neutral,geo,score,direct,observed,90000,ppd,null-calibrated,0.5
+neutral,geo,score,direct,observed,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,geo,score,direct,observed,90000,ppd,threshold,not detected
+neutral,geo,score,proxy,observed,2000,avgodds,null-calibrated,not detected
+neutral,geo,score,proxy,observed,2000,avgodds,statistical (p<.05),false alarm 48%
+neutral,geo,score,proxy,observed,2000,avgodds,threshold,false alarm 31%
+neutral,geo,score,proxy,observed,2000,calib,null-calibrated,not detected
+neutral,geo,score,proxy,observed,2000,calib,statistical (p<.05),false alarm 5%
+neutral,geo,score,proxy,observed,2000,calib,threshold,false alarm 9%
+neutral,geo,score,proxy,observed,2000,dir,null-calibrated,not detected
+neutral,geo,score,proxy,observed,2000,dir,statistical (p<.05),false alarm 86%
+neutral,geo,score,proxy,observed,2000,dir,threshold,not detected
+neutral,geo,score,proxy,observed,2000,dpd,null-calibrated,not detected
+neutral,geo,score,proxy,observed,2000,dpd,statistical (p<.05),false alarm 86%
+neutral,geo,score,proxy,observed,2000,dpd,threshold,false alarm 41%
+neutral,geo,score,proxy,observed,2000,dpr_mm,null-calibrated,not detected
+neutral,geo,score,proxy,observed,2000,dpr_mm,threshold,false alarm 94%
+neutral,geo,score,proxy,observed,2000,eod_mm,null-calibrated,not detected
+neutral,geo,score,proxy,observed,2000,eod_mm,threshold,false alarm 100%
+neutral,geo,score,proxy,observed,2000,eodds,null-calibrated,not detected
+neutral,geo,score,proxy,observed,2000,eodds,statistical (p<.05),false alarm 48%
+neutral,geo,score,proxy,observed,2000,eodds,threshold,false alarm 65%
+neutral,geo,score,proxy,observed,2000,eopp,null-calibrated,not detected
+neutral,geo,score,proxy,observed,2000,eopp,statistical (p<.05),false alarm 33%
+neutral,geo,score,proxy,observed,2000,eopp,threshold,not detected
+neutral,geo,score,proxy,observed,2000,ppd,null-calibrated,not detected
+neutral,geo,score,proxy,observed,2000,ppd,statistical (p<.05),false alarm 11%
+neutral,geo,score,proxy,observed,2000,ppd,threshold,not detected
+neutral,geo,score,proxy,observed,10000,avgodds,null-calibrated,5
+neutral,geo,score,proxy,observed,10000,avgodds,statistical (p<.05),false alarm 98%
+neutral,geo,score,proxy,observed,10000,avgodds,threshold,false alarm 12%
+neutral,geo,score,proxy,observed,10000,calib,null-calibrated,5
+neutral,geo,score,proxy,observed,10000,calib,statistical (p<.05),false alarm 9%
+neutral,geo,score,proxy,observed,10000,calib,threshold,not detected
+neutral,geo,score,proxy,observed,10000,dir,null-calibrated,5
+neutral,geo,score,proxy,observed,10000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,10000,dir,threshold,not detected
+neutral,geo,score,proxy,observed,10000,dpd,null-calibrated,5
+neutral,geo,score,proxy,observed,10000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,10000,dpd,threshold,false alarm 37%
+neutral,geo,score,proxy,observed,10000,dpr_mm,null-calibrated,not detected
+neutral,geo,score,proxy,observed,10000,dpr_mm,threshold,false alarm 91%
+neutral,geo,score,proxy,observed,10000,eod_mm,null-calibrated,not detected
+neutral,geo,score,proxy,observed,10000,eod_mm,threshold,false alarm 100%
+neutral,geo,score,proxy,observed,10000,eodds,null-calibrated,not detected
+neutral,geo,score,proxy,observed,10000,eodds,statistical (p<.05),false alarm 98%
+neutral,geo,score,proxy,observed,10000,eodds,threshold,false alarm 79%
+neutral,geo,score,proxy,observed,10000,eopp,null-calibrated,5
+neutral,geo,score,proxy,observed,10000,eopp,statistical (p<.05),false alarm 83%
+neutral,geo,score,proxy,observed,10000,eopp,threshold,not detected
+neutral,geo,score,proxy,observed,10000,ppd,null-calibrated,not detected
+neutral,geo,score,proxy,observed,10000,ppd,statistical (p<.05),false alarm 38%
+neutral,geo,score,proxy,observed,10000,ppd,threshold,not detected
+neutral,geo,score,proxy,observed,40000,avgodds,null-calibrated,3
+neutral,geo,score,proxy,observed,40000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,40000,avgodds,threshold,5
+neutral,geo,score,proxy,observed,40000,calib,null-calibrated,2
+neutral,geo,score,proxy,observed,40000,calib,statistical (p<.05),false alarm 15%
+neutral,geo,score,proxy,observed,40000,calib,threshold,not detected
+neutral,geo,score,proxy,observed,40000,dir,null-calibrated,3
+neutral,geo,score,proxy,observed,40000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,40000,dir,threshold,not detected
+neutral,geo,score,proxy,observed,40000,dpd,null-calibrated,3
+neutral,geo,score,proxy,observed,40000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,40000,dpd,threshold,false alarm 26%
+neutral,geo,score,proxy,observed,40000,dpr_mm,null-calibrated,not detected
+neutral,geo,score,proxy,observed,40000,dpr_mm,threshold,false alarm 74%
+neutral,geo,score,proxy,observed,40000,eod_mm,null-calibrated,not detected
+neutral,geo,score,proxy,observed,40000,eod_mm,threshold,false alarm 100%
+neutral,geo,score,proxy,observed,40000,eodds,null-calibrated,5
+neutral,geo,score,proxy,observed,40000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,40000,eodds,threshold,false alarm 89%
+neutral,geo,score,proxy,observed,40000,eopp,null-calibrated,2
+neutral,geo,score,proxy,observed,40000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,40000,eopp,threshold,not detected
+neutral,geo,score,proxy,observed,40000,ppd,null-calibrated,not detected
+neutral,geo,score,proxy,observed,40000,ppd,statistical (p<.05),false alarm 83%
+neutral,geo,score,proxy,observed,40000,ppd,threshold,not detected
+neutral,geo,score,proxy,observed,90000,avgodds,null-calibrated,2
+neutral,geo,score,proxy,observed,90000,avgodds,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,90000,avgodds,threshold,5
+neutral,geo,score,proxy,observed,90000,calib,null-calibrated,2
+neutral,geo,score,proxy,observed,90000,calib,statistical (p<.05),false alarm 24%
+neutral,geo,score,proxy,observed,90000,calib,threshold,not detected
+neutral,geo,score,proxy,observed,90000,dir,null-calibrated,2
+neutral,geo,score,proxy,observed,90000,dir,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,90000,dir,threshold,not detected
+neutral,geo,score,proxy,observed,90000,dpd,null-calibrated,2
+neutral,geo,score,proxy,observed,90000,dpd,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,90000,dpd,threshold,false alarm 24%
+neutral,geo,score,proxy,observed,90000,dpr_mm,null-calibrated,not detected
+neutral,geo,score,proxy,observed,90000,dpr_mm,threshold,false alarm 69%
+neutral,geo,score,proxy,observed,90000,eod_mm,null-calibrated,not detected
+neutral,geo,score,proxy,observed,90000,eod_mm,threshold,false alarm 100%
+neutral,geo,score,proxy,observed,90000,eodds,null-calibrated,5
+neutral,geo,score,proxy,observed,90000,eodds,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,90000,eodds,threshold,false alarm 94%
+neutral,geo,score,proxy,observed,90000,eopp,null-calibrated,2
+neutral,geo,score,proxy,observed,90000,eopp,statistical (p<.05),false alarm 100%
+neutral,geo,score,proxy,observed,90000,eopp,threshold,not detected
+neutral,geo,score,proxy,observed,90000,ppd,null-calibrated,5
+neutral,geo,score,proxy,observed,90000,ppd,statistical (p<.05),false alarm 99%
+neutral,geo,score,proxy,observed,90000,ppd,threshold,not detected

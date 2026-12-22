@@ -1,0 +1,28 @@
+mech,,label,label,score,score
+route,,direct,proxy,direct,proxy
+rule,metric,,,,
+null-calibrated,avgodds,0.05,not detected,0.2,2
+null-calibrated,calib,0.05,0.5,0.1,2
+null-calibrated,dir,not detected,not detected,0.2,2
+null-calibrated,dpd,not detected,not detected,0.2,2
+null-calibrated,dpr_mm,not detected,not detected,2,not detected
+null-calibrated,eod_mm,not detected,not detected,3,not detected
+null-calibrated,eodds,0.05,not detected,0.3,5
+null-calibrated,eopp,not detected,not detected,0.2,2
+null-calibrated,ppd,0.02,0.5,0.5,5
+statistical (p<.05),avgodds,false alarm 100%,false alarm 100%,false alarm 100%,false alarm 100%
+statistical (p<.05),calib,false alarm 24%,false alarm 24%,false alarm 24%,false alarm 24%
+statistical (p<.05),dir,false alarm 100%,false alarm 100%,false alarm 100%,false alarm 100%
+statistical (p<.05),dpd,false alarm 100%,false alarm 100%,false alarm 100%,false alarm 100%
+statistical (p<.05),eodds,false alarm 100%,false alarm 100%,false alarm 100%,false alarm 100%
+statistical (p<.05),eopp,false alarm 100%,false alarm 100%,false alarm 100%,false alarm 100%
+statistical (p<.05),ppd,false alarm 99%,false alarm 99%,false alarm 99%,false alarm 99%
+threshold,avgodds,not detected,not detected,0.3,5
+threshold,calib,0.1,not detected,0.5,not detected
+threshold,dir,not detected,not detected,0.75,not detected
+threshold,dpd,false alarm 24%,false alarm 24%,false alarm 24%,false alarm 24%
+threshold,dpr_mm,false alarm 67%,false alarm 67%,false alarm 67%,false alarm 67%
+threshold,eod_mm,false alarm 100%,false alarm 100%,false alarm 100%,false alarm 100%
+threshold,eodds,false alarm 95%,false alarm 95%,false alarm 95%,false alarm 95%
+threshold,eopp,not detected,not detected,1,not detected
+threshold,ppd,0.15,not detected,not detected,not detected
