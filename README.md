@@ -53,7 +53,3 @@ To redraw the 300k sample, download the national file and run `python extract_30
 ## Limits
 
 "Creditworthy" in the results means "approved by the feature-only fair lender", not "would repay". The injected penalties are stylised. This is research code, not a compliance tool.
-
-## AI assistance
-
-Claude (Anthropic) assisted with writing the scripts in this repository.
