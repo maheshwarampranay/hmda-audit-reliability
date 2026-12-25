@@ -1,92 +1,80 @@
-"""Paper figures (vector PDF) built only from saved experiment outputs.
-Run from figures/:  python make_figures.py
-Inputs: ../injection/results/*_neutral.csv, ../mitigation/results/runs.csv
-"""
-import pandas as pd
+"""Builds the paper figures. Run from figures/: python make_figures.py
+Optional arguments: <repo folder> <output folder>. The _narrow files are for the IEEE column width."""
+import sys
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import pandas as pd
 from matplotlib.patches import FancyBboxPatch
 
-OUT = "."
-BLUE, ORANGE, AQUA, GREY, INK, INK2 = "#257de0", "#f47230", "#00b894", "#9a9a9a", "#191919", "#666666"
-plt.rcParams.update({
-    "font.family": "DejaVu Sans", "font.size": 8, "axes.titlesize": 8.5, "axes.labelsize": 8,
-    "xtick.labelsize": 7.5, "ytick.labelsize": 7.5, "legend.fontsize": 7.5,
-    "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2, "ytick.color": INK2,
-    "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True,
-    "grid.color": "#e6e6e6", "grid.linewidth": 0.6, "axes.axisbelow": True,
-    "pdf.fonttype": 42, "savefig.bbox": "tight", "savefig.pad_inches": 0.02,
-})
+REPO = sys.argv[1] if len(sys.argv) > 1 else ".."
+OUT = sys.argv[2] if len(sys.argv) > 2 else "."
+BLUE, ORANGE, GREEN, GREY, INK, INK2 = "#257de0", "#f47230", "#00a383", "#8a8a8a", "#191919", "#555555"
+plt.rcParams.update({"font.family": "DejaVu Sans", "pdf.fonttype": 42, "font.size": 7, "axes.titlesize": 7.5,
+                     "axes.spines.top": False, "axes.spines.right": False, "axes.edgecolor": INK2,
+                     "xtick.color": INK2, "ytick.color": INK2, "axes.labelsize": 7, "axes.linewidth": 0.7})
 
-# ---------------------------------------------------------------- Fig. 1: study design
-fig, ax = plt.subplots(figsize=(6.8, 2.3))
-ax.set_xlim(-2, 102); ax.set_ylim(-1, 35); ax.axis("off")
-def box(x, y, w, h, title, body, edge=BLUE):
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.4,rounding_size=1.2",
-                                fc="#f4f8fd", ec=edge, lw=1.1))
-    ax.text(x + w / 2, y + h - 2.2, title, ha="center", va="top", fontsize=7.6, weight="bold", color=INK)
-    ax.text(x + w / 2, y + h - 6.6, body, ha="center", va="top", fontsize=6.6, color=INK2, linespacing=1.25)
-def arrow(x0, y0, x1, y1):
-    ax.annotate("", (x1, y1), (x0, y0), arrowprops=dict(arrowstyle="-|>", color=INK2, lw=0.9))
-box(0, 9, 15, 20, "HMDA 2025", "300k sample\nactions 1 / 3\n10 race-blind\nfeatures +\ntract share")
-box(19, 9, 16, 20, "Fair lender", "race-blind\nXGBoost score\n$s_0(x)$; labels\n$y_0\\sim$Bern$(s_0)$")
-box(39, 9, 17, 20, "Inject bias", "direct: $-\\delta$ on\nBlack logit\nproxy: $-\\delta k\\,t$\n(tract share $t$)", edge=ORANGE)
-box(60, 19, 18, 13, "A. Audit", "9 metrics x 3 rules\n5 seeds x 200 boot.\n-> detection, MDP")
-box(60, 1, 18, 14, "B. Mitigate", "Reweighing,\nExpGrad, ThreshOpt\n(DP / EO)")
-box(82, 9, 18, 20, "Compare to\nground truth", "\nwas bias caught?\nwho was flipped?\nwrongful denials\nby group", edge=AQUA)
-arrow(15.6, 19, 18.4, 19); arrow(35.6, 19, 38.4, 19)
-arrow(56.6, 21, 59.4, 25); arrow(56.6, 17, 59.4, 9)
-arrow(78.6, 25, 81.4, 21); arrow(78.6, 9, 81.4, 15)
-fig.savefig(f"{OUT}/fig1_design.pdf"); plt.close(fig)
+# ------------------------------------------------------------ Fig. 1: workflow
+FILL = {GREY: "#f6f6f6", BLUE: "#f1f7fe", ORANGE: "#fef5ef", GREEN: "#effaf7"}
+STEPS = {
+    1: ("1. Collect data", "US mortgage applications\nfrom 2025", GREY),
+    2: ("2. Clean and prepare", "Ten loan and applicant\ndetails; race kept aside", GREY),
+    3: ("3. Build a fair lender", "A model that\nnever sees race", BLUE),
+    4: ("4. Add known bias", "By race, by neighbourhood,\nor none", ORANGE),
+    5: ("5. Audit the lender", "Do the usual fairness\nchecks raise an alarm?", BLUE),
+    6: ("6. Try to fix the bias", "Apply five bias-reduction\nmethods", BLUE),
+    7: ("7. Compare outcomes", "What did the audit miss?\nWho gained, who lost?", GREEN),
+    8: ("8. Report", "Six questions every\naudit should answer", GREEN),
+}
 
-# ---------------------------------------------------------------- Fig. 3: DIR detection vs realized harm
-det = pd.read_csv("../injection/results/detection_rates_neutral.csv")
-eff = pd.read_csv("../injection/results/realized_effects_neutral.csv")
-sel = det[(det.model == "blind") & (det.mech == "score") & (det.labels == "observed")
-          & (det["size"] == det["size"].max()) & (det.metric == "dir")]
-eff = eff[(eff.model == "blind") & (eff.mech == "score")][["route", "strength", "d_approval_Black"]]
-sel = sel.merge(eff, on=["route", "strength"])
-sel["harm"] = -sel.d_approval_Black * 100
-sel = sel[sel.harm <= 15]
-rules = [("statistical (p<.05)", "(a) z-test of no difference"),
-         ("threshold", "(b) four-fifths rule (DIR<0.8)"),
-         ("null-calibrated", "(c) null-calibrated (oracle)")]
-fig, axes = plt.subplots(1, 3, figsize=(6.8, 2.15), sharey=True)
-for ax, (rule, title) in zip(axes, rules):
-    for route, col, mk, lab in [("direct", BLUE, "o", "Direct (race)"), ("proxy", ORANGE, "s", "Proxy (tract share)")]:
-        s = sel[(sel.rule == rule) & (sel.route == route)].sort_values("harm")
-        ax.fill_between(s.harm, s.ci_lo.clip(0, 1), s.ci_hi.clip(0, 1), color=col, alpha=0.15, lw=0)
-        ax.plot(s.harm, s.rate, color=col, lw=1.6, marker=mk, ms=4, label=lab,
-                markeredgecolor="white", markeredgewidth=0.6)
-    ax.axhline(0.8, color=INK2, lw=0.7, ls=":")
-    ax.set_title(title); ax.set_xlabel("Drop in Black approval (pp)"); ax.set_xlim(-0.3, 15)
-axes[0].set_ylabel("Detection rate"); axes[0].set_ylim(-0.03, 1.05)
-axes[0].text(7.5, 0.62, "fires at every strength,\nincluding no injected bias", ha="center", fontsize=6.5, color=INK2)
-axes[1].legend(loc="center left", bbox_to_anchor=(0.0, 0.5), frameon=False)
-fig.tight_layout(w_pad=0.8)
-fig.savefig(f"{OUT}/fig3_detection.pdf"); plt.close(fig)
+def workflow(size, H, w, h, pos, lines, name):
+    fig, ax = plt.subplots(figsize=size)
+    fig.subplots_adjust(0, 0, 1, 1); ax.set_xlim(0, 100); ax.set_ylim(0, H); ax.axis("off")
+    for k, (x, y) in pos.items():
+        title, body, col = STEPS[k]
+        ww = w[k] if isinstance(w, dict) else w
+        ax.add_patch(FancyBboxPatch((x, y), ww, h, boxstyle="round,pad=0,rounding_size=1.4", fc=FILL[col], ec=col, lw=1.1))
+        ax.text(x + ww / 2, y + h * 0.86, title, ha="center", va="top", fontsize=7.3, weight="bold", color=INK)
+        ax.text(x + ww / 2, y + h * 0.54, body, ha="center", va="top", fontsize=6.6, color=INK, linespacing=1.25)
+    for pts in lines:
+        xs, ys = zip(*pts)
+        if len(pts) > 2:
+            ax.plot(xs[:-1], ys[:-1], color=INK2, lw=1, solid_capstyle="butt")
+        ax.annotate("", pts[-1], pts[-2], arrowprops=dict(arrowstyle="-|>", color=INK2, lw=1, shrinkA=0, shrinkB=0))
+    fig.savefig(f"{OUT}/{name}"); plt.close(fig)
 
-# ---------------------------------------------------------------- Fig. 4: who is flipped by mitigation
-runs = pd.read_csv("../mitigation/results/runs.csv")
-meth = [("reweigh", "Reweighing"), ("eg_dp", "ExpGrad (DP)"), ("eg_eo", "ExpGrad (EO)"),
-        ("to_dp", "ThreshOpt (DP)"), ("to_eo", "ThreshOpt (EO)")]
-conds = [("none", "(a) No injected bias"), ("direct", "(b) Direct penalty, $\\delta$=1")]
-fig, axes = plt.subplots(1, 2, figsize=(6.8, 2.3), sharey=True)
-for ax, (route, title) in zip(axes, conds):
-    g = runs[runs.route == route].groupby("method")[["W_AtoD", "B_DtoA"]].agg(["mean", "std"])
-    ys = range(len(meth))
-    for off, colname, col, lab in [(-0.19, "B_DtoA", BLUE, "Black: denied $\\to$ approved"),
-                                   (0.19, "W_AtoD", ORANGE, "White: approved $\\to$ denied")]:
-        m = [g.loc[k, (colname, "mean")] for k, _ in meth]
-        e = [g.loc[k, (colname, "std")] for k, _ in meth]
-        ax.barh([y + off for y in ys], m, 0.36, xerr=e, color=col, label=lab,
-                error_kw=dict(ecolor=INK, lw=0.8, capsize=0))
-    ax.set_yticks(list(ys)); ax.set_yticklabels([l for _, l in meth])
-    ax.set_title(title); ax.set_xlabel("Test applicants flipped vs. baseline"); ax.grid(axis="y", visible=False)
-axes[0].invert_yaxis()
-h, l = axes[0].get_legend_handles_labels()
-fig.tight_layout(w_pad=1.0, rect=(0, 0, 1, 0.9))
-fig.legend(h, l, loc="upper center", ncol=2, frameon=False, bbox_to_anchor=(0.5, 1.0))
-fig.savefig(f"{OUT}/fig4_flips.pdf"); plt.close(fig)
-print("figures written to", OUT)
+# wide version (Springer)
+pos = {1: (1, 47), 2: (35, 47), 3: (69, 47), 4: (69, 24), 5: (35, 24), 6: (1, 24), 7: (1, 1), 8: (42, 1)}
+wid = {**{k: 30 for k in range(1, 9)}, 7: 34}
+workflow((4.8, 2.3), 65, wid, 17, pos, [
+    [(31, 55.5), (35, 55.5)], [(65, 55.5), (69, 55.5)], [(84, 47), (84, 41)],
+    [(69, 32.5), (65, 32.5)], [(35, 32.5), (31, 32.5)], [(16, 24), (16, 18)], [(35, 9.5), (42, 9.5)]], "fig1_workflow.pdf")
+
+# narrow version (IEEE column)
+pos = {1: (1, 83), 2: (52, 83), 3: (52, 56), 4: (1, 56), 5: (1, 29), 6: (52, 29), 7: (52, 2), 8: (1, 2)}
+workflow((3.45, 2.95), 103, 47, 19, pos, [
+    [(48, 92.5), (52, 92.5)], [(75.5, 83), (75.5, 75)], [(52, 65.5), (48, 65.5)], [(24.5, 56), (24.5, 48)],
+    [(48, 38.5), (52, 38.5)], [(75.5, 29), (75.5, 21)], [(52, 11.5), (48, 11.5)]], "fig1_workflow_narrow.pdf")
+
+# ------------------------------------------------------------ Fig. 2: whose decision changes after a fix?
+runs = pd.read_csv(f"{REPO}/mitigation/results/runs.csv")
+meth = [("reweigh", "Reweighing"), ("eg_dp", "Training, equal approvals"), ("eg_eo", "Training, equal errors"),
+        ("to_dp", "Cut-offs, equal approvals"), ("to_eo", "Cut-offs, equal errors")]
+def changes(size, name, narrow=False):
+    fig, axes = plt.subplots(1, 2, figsize=size, sharey=True, sharex=True)
+    for ax, route, title in zip(axes, ["none", "direct"], ["(a) Lender was fair", "(b) Lender was biased"]):
+        g = runs[runs.route == route].groupby("method")[["W_AtoD", "B_DtoA"]].agg(["mean", "std"])
+        for off, c, col, lab in [(-0.2, "B_DtoA", BLUE, "Black: denied → approved"), (0.2, "W_AtoD", ORANGE, "White: approved → denied")]:
+            ax.barh([i + off for i in range(5)], [g.loc[k, (c, "mean")] for k, _ in meth], 0.36,
+                    xerr=[g.loc[k, (c, "std")] for k, _ in meth], color=col, label=lab, error_kw=dict(ecolor=INK, lw=0.7))
+        ax.set_yticks(range(5)); ax.set_yticklabels([n.replace(", ", ",\n") if narrow else n for _, n in meth]); ax.set_title(title)
+        ax.set_xlim(0, 1050); ax.set_xticks([0, 500, 1000] if narrow else [0, 250, 500, 750, 1000])
+        ax.grid(axis="x", color="#e6e6e6", lw=0.6); ax.set_axisbelow(True)
+    axes[0].invert_yaxis()
+    h, l = axes[0].get_legend_handles_labels()
+    fig.supxlabel("Number of applicants whose decision changed", fontsize=7, x=0.64, y=0.01)
+    fig.tight_layout(w_pad=1.0, rect=(0, 0.03, 1, 0.89), pad=0.3)
+    fig.legend(h, l, loc="upper center", ncol=2, frameon=False, bbox_to_anchor=(0.5, 1.02))
+    fig.savefig(f"{OUT}/{name}"); plt.close(fig)
+
+changes((4.8, 1.85), "fig2_changes.pdf"); changes((3.45, 2.2), "fig2_changes_narrow.pdf", True)
