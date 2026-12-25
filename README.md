@@ -1,4 +1,4 @@
-# Can We Trust a Fairness Audit?
+# Reliability of Fairness Audits: Proxy Bias and the Side Effects of Bias Mitigation in Mortgage Credit Decisions
 
 Code, data samples and results for our paper on fairness audits in mortgage lending.
 
